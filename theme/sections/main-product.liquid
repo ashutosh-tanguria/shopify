@@ -1,0 +1,37 @@
+{% assign selected = product.selected_or_first_available_variant %}<section class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="{{ routes.root_url }}">Home</a> / <a href="{{ routes.all_products_collection_url }}">Shop</a> / <span>{{ product.title | escape }}</span></nav><div class="pdp"><div class="pdp-gallery" style="--bd:{{ product.metafields.custom.backdrop_color.value | default: '#e7e0d2' }}"><button class="pdp-main" data-ghost="{{ product.type | upcase | escape }}" data-zoom aria-label="Zoom product photograph">{% if selected.featured_image %}{{ selected.featured_image | image_url: width: 1400 | image_tag: widths:'400,600,900,1400', alt:product.title }}{% elsif product.featured_image %}{{ product.featured_image | image_url: width: 1400 | image_tag: widths:'400,600,900,1400', alt:product.title }}{% else %}{% render 'sample-image', item:product %}{% endif %}<span class="zoom-label">Zoom +</span></button><div class="thumbs">{% for image in product.images %}<button type="button" data-gallery="{{ image | image_url: width: 1400 }}" aria-label="View image {{ forloop.index }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ image | image_url: width: 150 | image_tag: alt:product.title, loading:'lazy' }}</button>{% endfor %}</div></div><div class="pdp-copy"><p class="eyebrow"><span class="rule"></span>{{ product.type | escape }} / STUDIO EDIT</p><h1>{{ product.title | escape }}</h1><div class="price"><span data-variant-price>{{ selected.price | money }}</span> <s data-variant-compare {% unless selected.compare_at_price > selected.price %}hidden{% endunless %}>{{ selected.compare_at_price | money }}</s></div><div class="rte">{{ product.description }}</div>{% form 'product', product, class:'variant-form', data-add-form:'' %}<fieldset><legend>Colour / size · <button type="button" class="line-link" data-size-guide>Size guide</button></legend><div class="size-buttons">{% for variant in product.variants %}<button type="button" data-variant="{{ variant.id }}" aria-pressed="{% if variant.id == selected.id %}true{% else %}false{% endif %}" {% unless variant.available %}disabled{% endunless %}>{{ variant.title | escape }}</button>{% endfor %}</div></fieldset><label class="sr" for="variant-{{ section.id }}">Variant</label><select name="id" id="variant-{{ section.id }}" class="variant-select" tabindex="-1" aria-hidden="true">{% for variant in product.variants %}<option value="{{ variant.id }}" data-price="{{ variant.price | money | escape }}" data-compare="{% if variant.compare_at_price > variant.price %}{{ variant.compare_at_price | money | escape }}{% endif %}" {% if variant.featured_image %}data-image="{{ variant.featured_image | image_url: width: 1400 }}"{% endif %} {% if variant.id == selected.id %}selected{% endif %} {% unless variant.available %}disabled{% endunless %}>{{ variant.title | escape }}</option>{% endfor %}</select><p data-availability>{% if selected.available %}Available{% else %}Currently unavailable{% endif %}</p><label>Quantity <input class="qty-input" type="number" name="quantity" value="1" min="1" max="99" required></label><div class="form-actions"><button type="submit" class="btn dark" data-add-button {% unless selected.available %}disabled{% endunless %}>{% if selected.available %}Add to bag →{% else %}Sold out{% endif %}</button><button type="button" class="heart-button" data-save="{{ product.handle }}" aria-label="Save to wishlist" aria-pressed="false">♡</button></div>{% if section.settings.dynamic_checkout %}{{ form | payment_button }}{% endif %}{% endform %}<p class="market-note">Shipping and taxes calculated at checkout.</p><div class="product-accordions"><details><summary>Delivery & returns</summary><p><a href="{{ shop.shipping_policy.url | default: pages.shipping.url }}">Delivery policy</a> · <a href="{{ shop.refund_policy.url | default: pages.returns.url }}">Returns policy</a></p></details>{% for block in section.blocks %}{% case block.type %}{% when '@app' %}{% render block %}{% when 'details' %}<details {{ block.shopify_attributes }}><summary>{{ block.settings.title | escape }}</summary><div class="rte">{{ block.settings.text }}</div></details>{% endcase %}{% endfor %}</div></div></div></section>{% render 'material-explorer', product:product, section:section %}<script type="application/ld+json">{{ product | structured_data }}</script>{% assign related = collections['best-sellers'] | default: collections.all %}<section class="wrap shelf"><div class="section-head"><div><p class="eyebrow">STYLE NOTES</p><h2>Complete the look.</h2></div><a class="line-link" href="{{ related.url }}">Explore</a></div><div class="product-grid">{% for item in related.products limit:4 %}{% unless item.id == product.id %}{% render 'product-card', item:item %}{% endunless %}{% endfor %}</div></section><section class="wrap shelf recent" data-recent-grid></section>
+{% schema %}
+{
+  "name": "Product information",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "dynamic_checkout",
+      "label": "Show dynamic checkout",
+      "default": true
+    }
+  ],
+  "blocks": [
+    {
+      "type": "@app"
+    },
+    {
+      "type": "details",
+      "name": "Information accordion",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "Fabric and care"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Content",
+          "default": "<p>See product details for material and care information.</p>"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

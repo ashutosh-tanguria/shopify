@@ -1,0 +1,7 @@
+<section class="wrap"><header class="page-heading"><p class="eyebrow"><span class="rule"></span>DISCOVER</p><h1>Search the studio</h1></header><form class="search-input" action="{{ routes.search_url }}"><input name="q" type="search" value="{{ search.terms | escape }}" placeholder="Search the studio" aria-label="Search" data-predictive><input name="type" type="hidden" value="product"><button class="btn dark">Search</button></form><div class="suggestions" data-suggestions></div>{% if search.performed %}{% paginate search.results by 12 %}<div class="shop-layout"><aside><button type="button" class="btn outline filter-toggle" data-filter-toggle aria-expanded="false">Filters +</button>{% render 'filters', results: search %}</aside><div><div class="listing-top"><span>{{ search.results_count }} pieces</span></div>{% render 'filter-chips', results: search %}<div class="product-grid">{% for item in search.results %}{% if item.object_type == 'product' or item.object_type == blank %}{% render 'product-card', item:item %}{% endif %}{% else %}<div class="empty"><h2>No pieces found.</h2><a class="btn outline" href="{{ routes.all_products_collection_url }}">Explore all pieces</a></div>{% endfor %}</div>{% if paginate.pages > 1 %}<nav class="pagination" aria-label="Pages">{{ paginate | default_pagination }}</nav>{% endif %}</div></div>{% endpaginate %}{% endif %}</section>
+{% schema %}
+{
+  "name": "Main Search",
+  "settings": []
+}
+{% endschema %}

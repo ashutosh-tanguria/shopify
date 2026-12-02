@@ -1,0 +1,7 @@
+<section class="wrap"><header class="page-heading"><p class="eyebrow"><span class="rule"></span>THE WARDROBE</p><h1>Collections</h1></header><div class="stories" style="margin:32px 0">{% for collection in collections %}{% if collection.image %}<a class="story" href="{{ collection.url }}">{{ collection.image | image_url: width: 800 | image_tag: alt:collection.title, loading:'lazy' }}<span>{{ collection.title | escape }}</span></a>{% endif %}{% endfor %}</div><nav class="collection-nav">{% for collection in collections %}<a href="{{ collection.url }}">{{ collection.title | escape }}</a>{% endfor %}</nav></section>
+{% schema %}
+{
+  "name": "Main List Collections",
+  "settings": []
+}
+{% endschema %}

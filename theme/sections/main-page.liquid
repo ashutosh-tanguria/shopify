@@ -1,0 +1,7 @@
+<section class="wrap"><header class="page-heading"><p class="eyebrow"><span class="rule"></span>THE STUDIO / CLIENT SERVICES</p><h1>{{ page.title | escape }}</h1></header><div class="content-layout"><aside>{% assign handles = 'about,contact,faq,size-guide,order-tracking,shipping,returns,privacy,terms' | split: ',' %}{% for handle in handles %}{% assign entry = pages[handle] %}{% if entry != blank %}<a href="{{ entry.url }}">{{ entry.title | escape }}</a>{% endif %}{% endfor %}</aside><article class="rte">{% if page.handle == 'about' %}<img src="{{ 'editorial-campaign.jpg' | asset_url }}" alt="Studio campaign" loading="lazy">{% endif %}{{ page.content }}</article></div></section>
+{% schema %}
+{
+  "name": "Main Page",
+  "settings": []
+}
+{% endschema %}

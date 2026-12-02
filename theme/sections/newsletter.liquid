@@ -1,0 +1,25 @@
+<section class="newsletter"><div><p class="eyebrow"><span class="rule"></span>STUDIO LETTERS</p><h2>{{ section.settings.heading | escape }}</h2><p>{{ section.settings.text | escape }}</p></div><div>{% form 'customer' %}<input type="hidden" name="contact[tags]" value="newsletter"><label for="mail-{{ section.id }}">Email address</label><div class="mail-row"><input id="mail-{{ section.id }}" type="email" name="contact[email]" autocomplete="email" required placeholder="Your email address"><button>Subscribe</button></div>{% if form.posted_successfully? %}<p role="status">Thank you for subscribing.</p>{% endif %}{{ form.errors | default_errors }}{% endform %}</div></section>
+{% schema %}
+{
+  "name": "Newsletter",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Letters from the studio"
+    },
+    {
+      "type": "text",
+      "id": "text",
+      "label": "Copy",
+      "default": "Seasonal edits, new arrivals and notes from our design desk."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Newsletter"
+    }
+  ]
+}
+{% endschema %}

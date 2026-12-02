@@ -1,0 +1,7 @@
+<section class="wrap"><header class="page-heading"><p class="eyebrow"><span class="rule"></span>CLIENT SERVICES</p><h1>{{ page.title | escape }}</h1></header><div class="content-layout"><aside><p>For questions about fit, fabrics or delivery, contact the studio.</p>{% if settings.whatsapp != blank %}<a href="{{ settings.whatsapp }}">WhatsApp support</a>{% endif %}</aside><div class="rte">{{ page.content }}{% form 'contact', class:'contact-form' %}{% if form.posted_successfully? %}<p role="status">Your message was sent. Thank you.</p>{% endif %}{{ form.errors | default_errors }}<label>Name<input name="contact[name]" required autocomplete="name"></label><label>Email<input type="email" name="contact[email]" required autocomplete="email"></label><label>Message<textarea name="contact[body]" required></textarea></label><button class="btn dark">Send message</button>{% endform %}</div></div></section>
+{% schema %}
+{
+  "name": "Main Contact",
+  "settings": []
+}
+{% endschema %}
