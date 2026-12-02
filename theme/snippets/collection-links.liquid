@@ -1,0 +1,1 @@
+<a href="{{ routes.all_products_collection_url }}">Shop all</a>{% assign handles = 'women,men,unisex,new-arrivals,best-sellers,sale' | split: ',' %}{% for handle in handles %}{% assign group = collections[handle] %}{% if group != blank %}<a href="{{ group.url }}">{{ group.title | escape }}</a>{% endif %}{% endfor %}

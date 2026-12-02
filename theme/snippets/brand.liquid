@@ -1,0 +1,1 @@
+{% if settings.logo != blank %}{{ settings.logo | image_url: width: 420 | image_tag: alt: shop.name, class: 'custom-logo' }}{% else %}<span class="wordmark">VELMONT<span>STUDIO</span></span>{% endif %}

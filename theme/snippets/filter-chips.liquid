@@ -1,0 +1,1 @@
+<div class="chips">{% for filter in results.filters %}{% for value in filter.active_values %}<a class="chip" href="{{ value.url_to_remove }}">{{ value.label | escape }} ×</a>{% endfor %}{% if filter.type == 'price_range' %}{% if filter.min_value.value or filter.max_value.value %}<a class="chip" href="{{ filter.url_to_remove }}">Price ×</a>{% endif %}{% endif %}{% endfor %}</div>

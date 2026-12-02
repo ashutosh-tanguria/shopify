@@ -1,0 +1,138 @@
+{%- assign total = 0 -%}{%- assign names = '' -%}
+{%- for block in section.blocks -%}{%- if block.settings.product -%}{%- assign total = total | plus: block.settings.product.price -%}{%- assign names = names | append: block.settings.product.title -%}{%- unless forloop.last -%}{%- assign names = names | append: ', ' -%}{%- endunless -%}{%- endif -%}{%- endfor -%}
+<section class="vm-story" data-vm-story style="--steps:{{ section.blocks.size | plus: 1 }}" aria-labelledby="story-title-{{ section.id }}">
+  <div class="vm-story-pin" style="--bd:{{ section.blocks.first.settings.backdrop | default: '#5b2a2c' }}">
+    <div class="vm-story-ghost" data-story-ghost aria-hidden="true">{{ section.blocks.first.settings.ghost | escape }}</div>
+    <div class="vm-story-copy"><p class="eyebrow"><span class="rule"></span>{{ section.settings.eyebrow | escape }}</p><h2 id="story-title-{{ section.id }}">{{ section.settings.heading | escape }} <i>{{ section.settings.heading_italic | escape }}</i></h2>
+      <ol class="vm-chapters">
+        {%- for block in section.blocks -%}{%- assign p = block.settings.product -%}{%- if p -%}
+        <li class="vm-chapter" data-chapter data-bd="{{ block.settings.backdrop }}" data-ghost="{{ block.settings.ghost | escape }}" {{ block.shopify_attributes }}><span class="no">{{ forloop.index | prepend: '0' | slice: -2, 2 }} / {{ block.settings.label | escape }}</span><h3>{{ p.title | escape }}</h3><p>{{ block.settings.text | default: p.type | escape }}</p><p class="meta">{{ p.price | money }} <a class="line-link" href="{{ p.url }}">View piece →</a></p></li>
+        {%- endif -%}{%- endfor -%}
+        <li class="vm-chapter" data-chapter data-bd="#1c1d1a" data-ghost="{{ section.settings.final_ghost | escape }}"><span class="no">{{ section.settings.final_label | escape }}</span><h3>{{ total | money }} {{ section.settings.final_title | escape }}</h3><p>{{ names | escape }}. {{ section.settings.final_text | escape }}</p><p class="meta"><a class="btn" href="{{ section.settings.final_link | default: routes.root_url }}">{{ section.settings.final_button | escape }} →</a></p></li>
+      </ol></div>
+    <div class="vm-story-stage" aria-hidden="true">{%- for block in section.blocks -%}{%- if block.settings.product -%}<figure class="vm-story-piece" data-story-piece style="--bd:{{ block.settings.backdrop }}">{{ block.settings.image | default: block.settings.product.featured_image | image_url: width: 900 | image_tag: loading: 'lazy', alt: '' }}</figure>{%- endif -%}{%- endfor -%}</div>
+    <div class="vm-story-rail" role="group" aria-label="Chapters">{%- for block in section.blocks -%}<button type="button" data-story-go="{{ forloop.index0 }}" aria-label="Chapter {{ forloop.index }}">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</button>{%- endfor -%}<button type="button" data-story-go="{{ section.blocks.size }}" aria-label="Final chapter">{{ section.blocks.size | plus: 1 | prepend: '0' | slice: -2, 2 }}</button></div>
+    <div class="vm-story-bar" aria-hidden="true"><i data-story-bar></i></div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Pinned story",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "A look in four moves"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Build it"
+    },
+    {
+      "type": "text",
+      "id": "heading_italic",
+      "label": "Heading (italic)",
+      "default": "layer by layer."
+    },
+    {
+      "type": "text",
+      "id": "final_label",
+      "label": "Final chapter label",
+      "default": "05 / The look"
+    },
+    {
+      "type": "text",
+      "id": "final_title",
+      "label": "Final chapter title (after the total)",
+      "default": "for four pieces."
+    },
+    {
+      "type": "text",
+      "id": "final_ghost",
+      "label": "Final ghost word",
+      "default": "LOOK"
+    },
+    {
+      "type": "textarea",
+      "id": "final_text",
+      "label": "Final text",
+      "default": "Real prices, real stock. Change any piece in the Wardrobe Studio."
+    },
+    {
+      "type": "text",
+      "id": "final_button",
+      "label": "Final button",
+      "default": "Open in Wardrobe Studio"
+    },
+    {
+      "type": "url",
+      "id": "final_link",
+      "label": "Final button link (the Studio share link works well)"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "chapter",
+      "name": "Chapter",
+      "limit": 6,
+      "settings": [
+        {
+          "type": "product",
+          "id": "product",
+          "label": "Product"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image override (transparent works best)"
+        },
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Label",
+          "default": "Top"
+        },
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Chapter text (real fabric and fit)"
+        },
+        {
+          "type": "color",
+          "id": "backdrop",
+          "label": "Backdrop colour",
+          "default": "#5b2a2c"
+        },
+        {
+          "type": "text",
+          "id": "ghost",
+          "label": "Ghost word",
+          "default": "KNIT"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Pinned story",
+      "blocks": [
+        {
+          "type": "chapter"
+        },
+        {
+          "type": "chapter"
+        },
+        {
+          "type": "chapter"
+        },
+        {
+          "type": "chapter"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

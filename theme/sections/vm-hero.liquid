@@ -1,0 +1,108 @@
+{%- assign first = section.blocks.first -%}
+{%- capture hero_json -%}[{% assign sep = '' %}{% for block in section.blocks %}{% assign p = block.settings.product %}{% if p %}{{ sep }}{"h":{{ p.handle | json }},"t":{{ p.title | json }},"n":{{ p.metafields.custom.index_number.value | default: forloop.index | json }},"u":{{ p.url | json }},"img":{{ block.settings.image | default: p.featured_image | image_url: width: 1000 | json }},"alt":{{ p.featured_image.alt | default: p.title | json }},"bd":{{ block.settings.backdrop | default: '#26322d' | json }},"g":{{ block.settings.ghost | default: p.type | upcase | json }},"pr":{{ p.price | money_without_trailing_zeros | strip_html | json }},"sub":{{ p.type | append: ' · ' | append: p.variants.first.option1 | json }}}{% assign sep = ',' %}{% endif %}{% endfor %}]{%- endcapture -%}
+{%- if first and first.settings.product -%}{%- assign p = first.settings.product -%}
+<section class="vm-hero" data-vm-hero style="--bd:{{ first.settings.backdrop }}" aria-label="Featured pieces">
+  <div class="vm-ghost" data-vm-ghost aria-hidden="true">{{ first.settings.ghost | default: p.type | upcase | escape }}</div>
+  <div class="vm-hero-copy"><p class="eyebrow"><span class="rule"></span>{{ section.settings.eyebrow | escape }}</p><h1>{{ section.settings.heading_1 | escape }}<br>{{ section.settings.heading_2_pre | escape }} <i>{{ section.settings.heading_2 | escape }}</i></h1><p class="lede">{{ section.settings.lede | escape }}</p>
+    <div class="vm-cta"><a class="btn" data-vm-cta href="{{ p.url }}">Shop No. {{ p.metafields.custom.index_number.value | default: 1 }} · {{ p.price | money_without_trailing_zeros }} →</a>{% if section.settings.link_label != blank %}<a class="line-link" href="{{ section.settings.link | default: routes.all_products_collection_url }}">{{ section.settings.link_label | escape }}</a>{% endif %}</div></div>
+  <figure class="vm-piece" data-vm-piece>{{ first.settings.image | default: p.featured_image | image_url: width: 1000 | image_tag: widths: '500,750,1000', sizes: '(max-width: 900px) 80vw, 45vw', loading: 'eager', fetchpriority: 'high', alt: p.featured_image.alt | default: p.title }}</figure>
+  <p class="vm-hint">Move to tilt</p>
+  <div class="vm-meta" aria-live="polite"><b data-vm-name>{{ p.title | escape }}</b><span data-vm-sub>{{ p.type | escape }} · {{ p.variants.first.option1 | escape }}</span></div>
+  <div class="vm-picker" role="tablist" aria-label="Choose a featured piece">{% for block in section.blocks %}{% if block.settings.product %}<button type="button" role="tab" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" aria-label="{{ block.settings.product.title | escape }}" data-i="{{ forloop.index0 }}" {{ block.shopify_attributes }}>{{ block.settings.product.metafields.custom.index_number.value | default: forloop.index }}</button>{% endif %}{% endfor %}</div>
+  <script type="application/json" data-vm-hero-data>{{ hero_json | replace: '</', '<\/' }}</script>
+</section>
+{%- endif -%}
+{% schema %}
+{
+  "name": "Featured-piece hero",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Edition 03 \u00b7 Autumn Winter"
+    },
+    {
+      "type": "text",
+      "id": "heading_1",
+      "label": "Heading line 1",
+      "default": "Thirty pieces."
+    },
+    {
+      "type": "text",
+      "id": "heading_2_pre",
+      "label": "Line 2 (regular)",
+      "default": "One"
+    },
+    {
+      "type": "text",
+      "id": "heading_2",
+      "label": "Line 2 (italic)",
+      "default": "wardrobe."
+    },
+    {
+      "type": "textarea",
+      "id": "lede",
+      "label": "Intro",
+      "default": "Every piece has a number, a colour and a place in the set. Cut to be worn together, and priced as it should be."
+    },
+    {
+      "type": "text",
+      "id": "link_label",
+      "label": "Secondary link label",
+      "default": "See all thirty"
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Secondary link"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "piece",
+      "name": "Featured piece",
+      "limit": 6,
+      "settings": [
+        {
+          "type": "product",
+          "id": "product",
+          "label": "Product"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image override (transparent PNG/WebP works best)"
+        },
+        {
+          "type": "color",
+          "id": "backdrop",
+          "label": "Backdrop colour",
+          "default": "#26322d"
+        },
+        {
+          "type": "text",
+          "id": "ghost",
+          "label": "Ghost word behind the piece"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Featured-piece hero",
+      "blocks": [
+        {
+          "type": "piece"
+        },
+        {
+          "type": "piece"
+        },
+        {
+          "type": "piece"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,54 @@
+<section class="vm-shelves" data-vm-shelves><div><p class="eyebrow"><span class="rule"></span>{{ section.settings.eyebrow | escape }}</p><h2>{{ section.settings.heading | escape }}<br><i>{{ section.settings.heading_italic | escape }}</i></h2><div>{% for block in section.blocks %}{% assign c = block.settings.collection %}{% if c %}<a class="vm-shelf{% if forloop.first %} is-on{% endif %}" href="{{ c.url }}" {{ block.shopify_attributes }}><em>{{ forloop.index | prepend: '0' | slice: -2, 2 }}</em><b>{{ c.title | escape }}</b><span>{{ c.products_count }} pieces</span></a>{% endif %}{% endfor %}</div></div>
+<div class="vm-shelf-photo" aria-hidden="true" style="--bd:{{ section.blocks.first.settings.collection.products.first.metafields.custom.backdrop_color.value | default: '#e7e0d2' }}">{% for block in section.blocks %}{% assign pr = block.settings.collection.products.first %}{% if pr %}{% assign on = '' %}{% if forloop.first %}{% assign on = 'is-on' %}{% endif %}{% assign bdc = pr.metafields.custom.backdrop_color.value | default: '#e7e0d2' %}{{ pr.featured_image | image_url: width: 700 | image_tag: loading: 'lazy', alt: '', class: on, data-bd: bdc }}{% endif %}{% endfor %}</div></section>
+{% schema %}
+{
+  "name": "Collection shelves",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "The shelves"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Seven wardrobes."
+    },
+    {
+      "type": "text",
+      "id": "heading_italic",
+      "label": "Heading (italic)",
+      "default": "Start anywhere."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "shelf",
+      "name": "Shelf",
+      "limit": 10,
+      "settings": [
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "Collection"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Collection shelves",
+      "blocks": [
+        {
+          "type": "shelf"
+        },
+        {
+          "type": "shelf"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

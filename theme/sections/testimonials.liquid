@@ -1,0 +1,37 @@
+{% if section.blocks.size > 0 %}<section class="wrap quotes"><h2>{{ section.settings.heading | escape }}</h2>{% for block in section.blocks %}<blockquote {{ block.shopify_attributes }}>“{{ block.settings.quote | escape }}”<cite>{{ block.settings.credit | escape }}</cite></blockquote>{% endfor %}</section>{% endif %}
+{% schema %}
+{
+  "name": "Testimonials",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "From our community"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "quote",
+      "name": "Testimonial",
+      "settings": [
+        {
+          "type": "textarea",
+          "id": "quote",
+          "label": "Approved quote"
+        },
+        {
+          "type": "text",
+          "id": "credit",
+          "label": "Attribution"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Testimonials"
+    }
+  ]
+}
+{% endschema %}

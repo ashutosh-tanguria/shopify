@@ -1,0 +1,27 @@
+{%- comment -%} Material Explorer. Reads product metafields custom.fabric / custom.fit / custom.care (define them in Settings > Custom data). Shows only what the merchant has filled in. {%- endcomment -%}
+{%- assign fabric = product.metafields.custom.fabric.value -%}{%- assign fit = product.metafields.custom.fit.value -%}{%- assign care = product.metafields.custom.care.value -%}
+{%- if fabric != blank or fit != blank or care != blank -%}
+<section class="explorer" data-explorer aria-labelledby="explorer-title-{{ section.id }}">
+  <figure class="explorer-photo">
+    {%- assign closeup = product.images[1] | default: product.featured_image -%}
+    {%- if closeup -%}{{ closeup | image_url: width: 1000 | image_tag: widths: '400,600,800,1000', sizes: '(max-width: 900px) 100vw, 45vw', loading: 'lazy', alt: closeup.alt | default: product.title }}{%- endif -%}
+    <figcaption>Close-up · hover to inspect</figcaption>
+  </figure>
+  <div>
+    <p class="eyebrow"><span class="rule"></span>Material explorer</p>
+    <h2 id="explorer-title-{{ section.id }}">Look <i>closer.</i></h2>
+    <div role="tablist" aria-label="Garment details">
+      {%- assign n = 0 -%}
+      {%- if fabric != blank -%}<button type="button" role="tab" id="tab-{{ section.id }}-0" aria-controls="panel-{{ section.id }}-0" aria-selected="true">Fabric</button>{%- endif -%}
+      {%- if fit != blank -%}<button type="button" role="tab" id="tab-{{ section.id }}-1" aria-controls="panel-{{ section.id }}-1" aria-selected="false">Fit</button>{%- endif -%}
+      {%- if care != blank -%}<button type="button" role="tab" id="tab-{{ section.id }}-2" aria-controls="panel-{{ section.id }}-2" aria-selected="false">Care</button>{%- endif -%}
+      <button type="button" role="tab" id="tab-{{ section.id }}-3" aria-controls="panel-{{ section.id }}-3" aria-selected="false">Colour</button>
+    </div>
+    {%- if fabric != blank -%}<div role="tabpanel" id="panel-{{ section.id }}-0" aria-labelledby="tab-{{ section.id }}-0"><h3>Fabric</h3><p>{{ fabric | escape }}</p></div>{%- endif -%}
+    {%- if fit != blank -%}<div role="tabpanel" id="panel-{{ section.id }}-1" aria-labelledby="tab-{{ section.id }}-1"><h3>Fit</h3><p>{{ fit | escape }}</p></div>{%- endif -%}
+    {%- if care != blank -%}<div role="tabpanel" id="panel-{{ section.id }}-2" aria-labelledby="tab-{{ section.id }}-2"><h3>Care</h3><p>{{ care | escape }}</p></div>{%- endif -%}
+    <div role="tabpanel" id="panel-{{ section.id }}-3" aria-labelledby="tab-{{ section.id }}-3"><h3>Colour</h3><p>{{ product.options_with_values.first.values | join: ', ' | escape }}</p></div>
+    <p class="honest">Photographic close-up. A 3D garment viewer is only shown when a model is attached to the product.</p>
+  </div>
+</section>
+{%- endif -%}

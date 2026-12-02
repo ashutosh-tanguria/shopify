@@ -1,0 +1,18 @@
+<div class="vm-marquee" aria-hidden="true"><div class="vm-marquee-track">{%- for pass in (1..2) -%}{%- for item in section.settings.collection.products limit: 40 -%}<a href="{{ item.url }}" tabindex="-1">{{ item.title | escape }}{% if item.metafields.custom.index_number.value != blank %}<sup>{{ item.metafields.custom.index_number.value | escape }}</sup>{% endif %}</a>{%- endfor -%}{%- endfor -%}</div></div>
+{% schema %}
+{
+  "name": "Product marquee",
+  "settings": [
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Collection"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product marquee"
+    }
+  ]
+}
+{% endschema %}
