@@ -1,0 +1,3748 @@
+[
+ {
+  "id": 1,
+  "handle": "heavy-cotton-tee",
+  "title": "Heavy Cotton Tee",
+  "type": "Basics",
+  "description": "Heavy Cotton Tee in ivory, designed around a clean silhouette and considered proportions. Relaxed, boxy cut. Made from 100% cotton for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 5900,
+  "compare_at_price": 0,
+  "tags": [
+   "unisex",
+   "basics",
+   "men",
+   "women",
+   "best-sellers"
+  ],
+  "url": "/products/heavy-cotton-tee",
+  "color": "Ivory",
+  "color_hex": "#e8e2d2",
+  "fabric": "100% cotton",
+  "fit": "Relaxed, boxy cut",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Heavy Cotton Tee | VELMONT STUDIO",
+  "seo_description": "Heavy Cotton Tee in ivory, designed around a clean silhouette and considered proportions. Relaxed, boxy cut. Made from 100% cotton for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-heavy-cotton-tee.webp",
+   "alt": "Heavy Cotton Tee in Ivory",
+   "width": 988,
+   "height": 901
+  },
+  "images": [
+   "/assets/cut-heavy-cotton-tee.webp",
+   "/assets/product-heavy-cotton-tee-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10001,
+    "title": "Ivory / XS",
+    "option1": "Ivory",
+    "option2": "XS",
+    "options": [
+     "Ivory",
+     "XS"
+    ],
+    "sku": "VS-001-01",
+    "price": 5900,
+    "compare_at_price": 0,
+    "available": false,
+    "inventory_quantity": 0,
+    "weight": 200
+   },
+   {
+    "id": 10002,
+    "title": "Ivory / S",
+    "option1": "Ivory",
+    "option2": "S",
+    "options": [
+     "Ivory",
+     "S"
+    ],
+    "sku": "VS-001-02",
+    "price": 5900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 6,
+    "weight": 200
+   },
+   {
+    "id": 10003,
+    "title": "Ivory / M",
+    "option1": "Ivory",
+    "option2": "M",
+    "options": [
+     "Ivory",
+     "M"
+    ],
+    "sku": "VS-001-03",
+    "price": 5900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 7,
+    "weight": 200
+   },
+   {
+    "id": 10004,
+    "title": "Ivory / L",
+    "option1": "Ivory",
+    "option2": "L",
+    "options": [
+     "Ivory",
+     "L"
+    ],
+    "sku": "VS-001-04",
+    "price": 5900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 8,
+    "weight": 200
+   },
+   {
+    "id": 10005,
+    "title": "Ivory / XL",
+    "option1": "Ivory",
+    "option2": "XL",
+    "options": [
+     "Ivory",
+     "XL"
+    ],
+    "sku": "VS-001-05",
+    "price": 5900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 9,
+    "weight": 200
+   }
+  ],
+  "available": true,
+  "related": [
+   2,
+   6,
+   11
+  ],
+  "backdrop": "#2b3a34",
+  "number": "01",
+  "ghost": "ESSENTIAL",
+  "moods": [
+   "weekend"
+  ],
+  "photo": "/assets/product-heavy-cotton-tee.jpg"
+ },
+ {
+  "id": 2,
+  "handle": "contour-cotton-tee",
+  "title": "Contour Cotton Tee",
+  "type": "Basics",
+  "description": "Contour Cotton Tee in black, designed around a clean silhouette and considered proportions. Close, shaped fit. Made from 100% cotton for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 5500,
+  "compare_at_price": 0,
+  "tags": [
+   "women",
+   "basics",
+   "new-arrivals"
+  ],
+  "url": "/products/contour-cotton-tee",
+  "color": "Black",
+  "color_hex": "#292927",
+  "fabric": "100% cotton",
+  "fit": "Close, shaped fit",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Contour Cotton Tee | VELMONT STUDIO",
+  "seo_description": "Contour Cotton Tee in black, designed around a clean silhouette and considered proportions. Close, shaped fit. Made from 100% cotton for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-contour-cotton-tee.webp",
+   "alt": "Contour Cotton Tee in Black",
+   "width": 818,
+   "height": 970
+  },
+  "images": [
+   "/assets/cut-contour-cotton-tee.webp",
+   "/assets/product-contour-cotton-tee-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10011,
+    "title": "Black / XS",
+    "option1": "Black",
+    "option2": "XS",
+    "options": [
+     "Black",
+     "XS"
+    ],
+    "sku": "VS-002-01",
+    "price": 5500,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 8,
+    "weight": 200
+   },
+   {
+    "id": 10012,
+    "title": "Black / S",
+    "option1": "Black",
+    "option2": "S",
+    "options": [
+     "Black",
+     "S"
+    ],
+    "sku": "VS-002-02",
+    "price": 5500,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 9,
+    "weight": 200
+   },
+   {
+    "id": 10013,
+    "title": "Black / M",
+    "option1": "Black",
+    "option2": "M",
+    "options": [
+     "Black",
+     "M"
+    ],
+    "sku": "VS-002-03",
+    "price": 5500,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 10,
+    "weight": 200
+   },
+   {
+    "id": 10014,
+    "title": "Black / L",
+    "option1": "Black",
+    "option2": "L",
+    "options": [
+     "Black",
+     "L"
+    ],
+    "sku": "VS-002-04",
+    "price": 5500,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 11,
+    "weight": 200
+   },
+   {
+    "id": 10015,
+    "title": "Black / XL",
+    "option1": "Black",
+    "option2": "XL",
+    "options": [
+     "Black",
+     "XL"
+    ],
+    "sku": "VS-002-05",
+    "price": 5500,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 12,
+    "weight": 200
+   }
+  ],
+  "available": true,
+  "related": [
+   3,
+   7,
+   12
+  ],
+  "backdrop": "#d9cfbd",
+  "number": "02",
+  "ghost": "ESSENTIAL",
+  "moods": [
+   "weekend"
+  ],
+  "photo": "/assets/product-contour-cotton-tee.jpg"
+ },
+ {
+  "id": 3,
+  "handle": "everyday-jersey-tee",
+  "title": "Everyday Jersey Tee",
+  "type": "Basics",
+  "description": "Everyday Jersey Tee in olive, designed around a clean silhouette and considered proportions. Regular fit. Made from 100% cotton for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 4900,
+  "compare_at_price": 0,
+  "tags": [
+   "men",
+   "basics"
+  ],
+  "url": "/products/everyday-jersey-tee",
+  "color": "Olive",
+  "color_hex": "#77764f",
+  "fabric": "100% cotton",
+  "fit": "Regular fit",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Everyday Jersey Tee | VELMONT STUDIO",
+  "seo_description": "Everyday Jersey Tee in olive, designed around a clean silhouette and considered proportions. Regular fit. Made from 100% cotton for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-everyday-jersey-tee.webp",
+   "alt": "Everyday Jersey Tee in Olive",
+   "width": 954,
+   "height": 968
+  },
+  "images": [
+   "/assets/cut-everyday-jersey-tee.webp",
+   "/assets/product-everyday-jersey-tee-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10021,
+    "title": "Olive / XS",
+    "option1": "Olive",
+    "option2": "XS",
+    "options": [
+     "Olive",
+     "XS"
+    ],
+    "sku": "VS-003-01",
+    "price": 4900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 11,
+    "weight": 200
+   },
+   {
+    "id": 10022,
+    "title": "Olive / S",
+    "option1": "Olive",
+    "option2": "S",
+    "options": [
+     "Olive",
+     "S"
+    ],
+    "sku": "VS-003-02",
+    "price": 4900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 12,
+    "weight": 200
+   },
+   {
+    "id": 10023,
+    "title": "Olive / M",
+    "option1": "Olive",
+    "option2": "M",
+    "options": [
+     "Olive",
+     "M"
+    ],
+    "sku": "VS-003-03",
+    "price": 4900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 13,
+    "weight": 200
+   },
+   {
+    "id": 10024,
+    "title": "Olive / L",
+    "option1": "Olive",
+    "option2": "L",
+    "options": [
+     "Olive",
+     "L"
+    ],
+    "sku": "VS-003-04",
+    "price": 4900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 14,
+    "weight": 200
+   },
+   {
+    "id": 10025,
+    "title": "Olive / XL",
+    "option1": "Olive",
+    "option2": "XL",
+    "options": [
+     "Olive",
+     "XL"
+    ],
+    "sku": "VS-003-05",
+    "price": 4900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 15,
+    "weight": 200
+   }
+  ],
+  "available": true,
+  "related": [
+   4,
+   8,
+   13
+  ],
+  "backdrop": "#e6dfd0",
+  "number": "03",
+  "ghost": "ESSENTIAL",
+  "moods": [
+   "weekend"
+  ],
+  "photo": "/assets/product-everyday-jersey-tee.jpg"
+ },
+ {
+  "id": 4,
+  "handle": "ribbed-tank",
+  "title": "Ribbed Tank",
+  "type": "Basics",
+  "description": "Ribbed Tank in ivory, designed around a clean silhouette and considered proportions. Close fit. Made from 95% cotton, 5% elastane for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 3900,
+  "compare_at_price": 0,
+  "tags": [
+   "women",
+   "basics",
+   "best-sellers"
+  ],
+  "url": "/products/ribbed-tank",
+  "color": "Ivory",
+  "color_hex": "#e8e2d2",
+  "fabric": "95% cotton, 5% elastane",
+  "fit": "Close fit",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Ribbed Tank | VELMONT STUDIO",
+  "seo_description": "Ribbed Tank in ivory, designed around a clean silhouette and considered proportions. Close fit. Made from 95% cotton, 5% elastane for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-ribbed-tank.webp",
+   "alt": "Ribbed Tank in Ivory",
+   "width": 612,
+   "height": 979
+  },
+  "images": [
+   "/assets/cut-ribbed-tank.webp",
+   "/assets/product-ribbed-tank-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10031,
+    "title": "Ivory / XS",
+    "option1": "Ivory",
+    "option2": "XS",
+    "options": [
+     "Ivory",
+     "XS"
+    ],
+    "sku": "VS-004-01",
+    "price": 3900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 14,
+    "weight": 200
+   },
+   {
+    "id": 10032,
+    "title": "Ivory / S",
+    "option1": "Ivory",
+    "option2": "S",
+    "options": [
+     "Ivory",
+     "S"
+    ],
+    "sku": "VS-004-02",
+    "price": 3900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 15,
+    "weight": 200
+   },
+   {
+    "id": 10033,
+    "title": "Ivory / M",
+    "option1": "Ivory",
+    "option2": "M",
+    "options": [
+     "Ivory",
+     "M"
+    ],
+    "sku": "VS-004-03",
+    "price": 3900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 16,
+    "weight": 200
+   },
+   {
+    "id": 10034,
+    "title": "Ivory / L",
+    "option1": "Ivory",
+    "option2": "L",
+    "options": [
+     "Ivory",
+     "L"
+    ],
+    "sku": "VS-004-04",
+    "price": 3900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 17,
+    "weight": 200
+   },
+   {
+    "id": 10035,
+    "title": "Ivory / XL",
+    "option1": "Ivory",
+    "option2": "XL",
+    "options": [
+     "Ivory",
+     "XL"
+    ],
+    "sku": "VS-004-05",
+    "price": 3900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 18,
+    "weight": 200
+   }
+  ],
+  "available": true,
+  "related": [
+   5,
+   9,
+   14
+  ],
+  "backdrop": "#2f3b4a",
+  "number": "04",
+  "ghost": "ESSENTIAL",
+  "moods": [
+   "weekend"
+  ],
+  "photo": "/assets/product-ribbed-tank.jpg"
+ },
+ {
+  "id": 5,
+  "handle": "long-sleeve-jersey",
+  "title": "Long Sleeve Jersey",
+  "type": "Basics",
+  "description": "Long Sleeve Jersey in taupe, designed around a clean silhouette and considered proportions. Relaxed fit. Made from 100% cotton for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 6900,
+  "compare_at_price": 0,
+  "tags": [
+   "unisex",
+   "basics",
+   "men",
+   "women",
+   "new-arrivals"
+  ],
+  "url": "/products/long-sleeve-jersey",
+  "color": "Taupe",
+  "color_hex": "#938276",
+  "fabric": "100% cotton",
+  "fit": "Relaxed fit",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Long Sleeve Jersey | VELMONT STUDIO",
+  "seo_description": "Long Sleeve Jersey in taupe, designed around a clean silhouette and considered proportions. Relaxed fit. Made from 100% cotton for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-long-sleeve-jersey.webp",
+   "alt": "Long Sleeve Jersey in Taupe",
+   "width": 934,
+   "height": 933
+  },
+  "images": [
+   "/assets/cut-long-sleeve-jersey.webp",
+   "/assets/product-long-sleeve-jersey-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10041,
+    "title": "Taupe / XS",
+    "option1": "Taupe",
+    "option2": "XS",
+    "options": [
+     "Taupe",
+     "XS"
+    ],
+    "sku": "VS-005-01",
+    "price": 6900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 17,
+    "weight": 200
+   },
+   {
+    "id": 10042,
+    "title": "Taupe / S",
+    "option1": "Taupe",
+    "option2": "S",
+    "options": [
+     "Taupe",
+     "S"
+    ],
+    "sku": "VS-005-02",
+    "price": 6900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 18,
+    "weight": 200
+   },
+   {
+    "id": 10043,
+    "title": "Taupe / M",
+    "option1": "Taupe",
+    "option2": "M",
+    "options": [
+     "Taupe",
+     "M"
+    ],
+    "sku": "VS-005-03",
+    "price": 6900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 19,
+    "weight": 200
+   },
+   {
+    "id": 10044,
+    "title": "Taupe / L",
+    "option1": "Taupe",
+    "option2": "L",
+    "options": [
+     "Taupe",
+     "L"
+    ],
+    "sku": "VS-005-04",
+    "price": 6900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 20,
+    "weight": 200
+   },
+   {
+    "id": 10045,
+    "title": "Taupe / XL",
+    "option1": "Taupe",
+    "option2": "XL",
+    "options": [
+     "Taupe",
+     "XL"
+    ],
+    "sku": "VS-005-05",
+    "price": 6900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 21,
+    "weight": 200
+   }
+  ],
+  "available": true,
+  "related": [
+   6,
+   10,
+   15
+  ],
+  "backdrop": "#d9cfbd",
+  "number": "05",
+  "ghost": "ESSENTIAL",
+  "moods": [
+   "weekend"
+  ],
+  "photo": "/assets/product-long-sleeve-jersey.jpg"
+ },
+ {
+  "id": 6,
+  "handle": "piqu-polo",
+  "title": "Piqué Polo",
+  "type": "Basics",
+  "description": "Piqué Polo in charcoal, designed around a clean silhouette and considered proportions. Straight fit. Made from 100% cotton for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 8500,
+  "compare_at_price": 0,
+  "tags": [
+   "men",
+   "basics"
+  ],
+  "url": "/products/piqu-polo",
+  "color": "Charcoal",
+  "color_hex": "#454541",
+  "fabric": "100% cotton",
+  "fit": "Straight fit",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Piqué Polo | VELMONT STUDIO",
+  "seo_description": "Piqué Polo in charcoal, designed around a clean silhouette and considered proportions. Straight fit. Made from 100% cotton for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-piqu-polo.webp",
+   "alt": "Piqué Polo in Charcoal",
+   "width": 970,
+   "height": 951
+  },
+  "images": [
+   "/assets/cut-piqu-polo.webp",
+   "/assets/product-piqu-polo-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10051,
+    "title": "Charcoal / XS",
+    "option1": "Charcoal",
+    "option2": "XS",
+    "options": [
+     "Charcoal",
+     "XS"
+    ],
+    "sku": "VS-006-01",
+    "price": 8500,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 20,
+    "weight": 200
+   },
+   {
+    "id": 10052,
+    "title": "Charcoal / S",
+    "option1": "Charcoal",
+    "option2": "S",
+    "options": [
+     "Charcoal",
+     "S"
+    ],
+    "sku": "VS-006-02",
+    "price": 8500,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 21,
+    "weight": 200
+   },
+   {
+    "id": 10053,
+    "title": "Charcoal / M",
+    "option1": "Charcoal",
+    "option2": "M",
+    "options": [
+     "Charcoal",
+     "M"
+    ],
+    "sku": "VS-006-03",
+    "price": 8500,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 5,
+    "weight": 200
+   },
+   {
+    "id": 10054,
+    "title": "Charcoal / L",
+    "option1": "Charcoal",
+    "option2": "L",
+    "options": [
+     "Charcoal",
+     "L"
+    ],
+    "sku": "VS-006-04",
+    "price": 8500,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 6,
+    "weight": 200
+   },
+   {
+    "id": 10055,
+    "title": "Charcoal / XL",
+    "option1": "Charcoal",
+    "option2": "XL",
+    "options": [
+     "Charcoal",
+     "XL"
+    ],
+    "sku": "VS-006-05",
+    "price": 8500,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 7,
+    "weight": 200
+   }
+  ],
+  "available": true,
+  "related": [
+   7,
+   11,
+   16
+  ],
+  "backdrop": "#d9cfbd",
+  "number": "06",
+  "ghost": "ESSENTIAL",
+  "moods": [
+   "weekend"
+  ],
+  "photo": "/assets/product-piqu-polo.jpg"
+ },
+ {
+  "id": 7,
+  "handle": "boxy-cotton-overshirt",
+  "title": "Boxy Cotton Overshirt",
+  "type": "Shirts",
+  "description": "Boxy Cotton Overshirt in espresso, designed around a clean silhouette and considered proportions. Boxy, dropped shoulder. Made from 100% cotton for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 13900,
+  "compare_at_price": 0,
+  "tags": [
+   "unisex",
+   "shirts",
+   "men",
+   "women",
+   "best-sellers"
+  ],
+  "url": "/products/boxy-cotton-overshirt",
+  "color": "Espresso",
+  "color_hex": "#74513c",
+  "fabric": "100% cotton",
+  "fit": "Boxy, dropped shoulder",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Boxy Cotton Overshirt | VELMONT STUDIO",
+  "seo_description": "Boxy Cotton Overshirt in espresso, designed around a clean silhouette and considered proportions. Boxy, dropped shoulder. Made from 100% cotton for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-boxy-cotton-overshirt.webp",
+   "alt": "Boxy Cotton Overshirt in Espresso",
+   "width": 1042,
+   "height": 970
+  },
+  "images": [
+   "/assets/cut-boxy-cotton-overshirt.webp",
+   "/assets/product-boxy-cotton-overshirt-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10061,
+    "title": "Espresso / XS",
+    "option1": "Espresso",
+    "option2": "XS",
+    "options": [
+     "Espresso",
+     "XS"
+    ],
+    "sku": "VS-007-01",
+    "price": 13900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 6,
+    "weight": 450
+   },
+   {
+    "id": 10062,
+    "title": "Espresso / S",
+    "option1": "Espresso",
+    "option2": "S",
+    "options": [
+     "Espresso",
+     "S"
+    ],
+    "sku": "VS-007-02",
+    "price": 13900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 7,
+    "weight": 450
+   },
+   {
+    "id": 10063,
+    "title": "Espresso / M",
+    "option1": "Espresso",
+    "option2": "M",
+    "options": [
+     "Espresso",
+     "M"
+    ],
+    "sku": "VS-007-03",
+    "price": 13900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 8,
+    "weight": 450
+   },
+   {
+    "id": 10064,
+    "title": "Espresso / L",
+    "option1": "Espresso",
+    "option2": "L",
+    "options": [
+     "Espresso",
+     "L"
+    ],
+    "sku": "VS-007-04",
+    "price": 13900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 9,
+    "weight": 450
+   },
+   {
+    "id": 10065,
+    "title": "Espresso / XL",
+    "option1": "Espresso",
+    "option2": "XL",
+    "options": [
+     "Espresso",
+     "XL"
+    ],
+    "sku": "VS-007-05",
+    "price": 13900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 10,
+    "weight": 450
+   }
+  ],
+  "available": true,
+  "related": [
+   8,
+   12,
+   17
+  ],
+  "backdrop": "#a95c43",
+  "number": "07",
+  "ghost": "SHIRTING",
+  "moods": [
+   "layer",
+   "weekend",
+   "work"
+  ],
+  "photo": "/assets/product-boxy-cotton-overshirt.jpg"
+ },
+ {
+  "id": 8,
+  "handle": "clean-poplin-shirt",
+  "title": "Clean Poplin Shirt",
+  "type": "Shirts",
+  "description": "Clean Poplin Shirt in white, designed around a clean silhouette and considered proportions. Relaxed fit. Made from 100% cotton for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 10900,
+  "compare_at_price": 0,
+  "tags": [
+   "women",
+   "shirts",
+   "new-arrivals"
+  ],
+  "url": "/products/clean-poplin-shirt",
+  "color": "White",
+  "color_hex": "#f5f3ec",
+  "fabric": "100% cotton",
+  "fit": "Relaxed fit",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Clean Poplin Shirt | VELMONT STUDIO",
+  "seo_description": "Clean Poplin Shirt in white, designed around a clean silhouette and considered proportions. Relaxed fit. Made from 100% cotton for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-clean-poplin-shirt.webp",
+   "alt": "Clean Poplin Shirt in White",
+   "width": 936,
+   "height": 1000
+  },
+  "images": [
+   "/assets/cut-clean-poplin-shirt.webp",
+   "/assets/product-clean-poplin-shirt-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10071,
+    "title": "White / XS",
+    "option1": "White",
+    "option2": "XS",
+    "options": [
+     "White",
+     "XS"
+    ],
+    "sku": "VS-008-01",
+    "price": 10900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 9,
+    "weight": 450
+   },
+   {
+    "id": 10072,
+    "title": "White / S",
+    "option1": "White",
+    "option2": "S",
+    "options": [
+     "White",
+     "S"
+    ],
+    "sku": "VS-008-02",
+    "price": 10900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 10,
+    "weight": 450
+   },
+   {
+    "id": 10073,
+    "title": "White / M",
+    "option1": "White",
+    "option2": "M",
+    "options": [
+     "White",
+     "M"
+    ],
+    "sku": "VS-008-03",
+    "price": 10900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 11,
+    "weight": 450
+   },
+   {
+    "id": 10074,
+    "title": "White / L",
+    "option1": "White",
+    "option2": "L",
+    "options": [
+     "White",
+     "L"
+    ],
+    "sku": "VS-008-04",
+    "price": 10900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 12,
+    "weight": 450
+   },
+   {
+    "id": 10075,
+    "title": "White / XL",
+    "option1": "White",
+    "option2": "XL",
+    "options": [
+     "White",
+     "XL"
+    ],
+    "sku": "VS-008-05",
+    "price": 10900,
+    "compare_at_price": 0,
+    "available": false,
+    "inventory_quantity": 0,
+    "weight": 450
+   }
+  ],
+  "available": true,
+  "related": [
+   9,
+   13,
+   18
+  ],
+  "backdrop": "#a9b3a0",
+  "number": "08",
+  "ghost": "SHIRTING",
+  "moods": [
+   "work"
+  ],
+  "photo": "/assets/product-clean-poplin-shirt.jpg"
+ },
+ {
+  "id": 9,
+  "handle": "striped-oxford-shirt",
+  "title": "Striped Oxford Shirt",
+  "type": "Shirts",
+  "description": "Striped Oxford Shirt in blue, designed around a clean silhouette and considered proportions. Regular fit. Made from 100% cotton for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 11900,
+  "compare_at_price": 0,
+  "tags": [
+   "men",
+   "shirts"
+  ],
+  "url": "/products/striped-oxford-shirt",
+  "color": "Blue",
+  "color_hex": "#64829e",
+  "fabric": "100% cotton",
+  "fit": "Regular fit",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Striped Oxford Shirt | VELMONT STUDIO",
+  "seo_description": "Striped Oxford Shirt in blue, designed around a clean silhouette and considered proportions. Regular fit. Made from 100% cotton for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-striped-oxford-shirt.webp",
+   "alt": "Striped Oxford Shirt in Blue",
+   "width": 926,
+   "height": 1032
+  },
+  "images": [
+   "/assets/cut-striped-oxford-shirt.webp",
+   "/assets/product-striped-oxford-shirt-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10081,
+    "title": "Blue / XS",
+    "option1": "Blue",
+    "option2": "XS",
+    "options": [
+     "Blue",
+     "XS"
+    ],
+    "sku": "VS-009-01",
+    "price": 11900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 12,
+    "weight": 450
+   },
+   {
+    "id": 10082,
+    "title": "Blue / S",
+    "option1": "Blue",
+    "option2": "S",
+    "options": [
+     "Blue",
+     "S"
+    ],
+    "sku": "VS-009-02",
+    "price": 11900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 13,
+    "weight": 450
+   },
+   {
+    "id": 10083,
+    "title": "Blue / M",
+    "option1": "Blue",
+    "option2": "M",
+    "options": [
+     "Blue",
+     "M"
+    ],
+    "sku": "VS-009-03",
+    "price": 11900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 14,
+    "weight": 450
+   },
+   {
+    "id": 10084,
+    "title": "Blue / L",
+    "option1": "Blue",
+    "option2": "L",
+    "options": [
+     "Blue",
+     "L"
+    ],
+    "sku": "VS-009-04",
+    "price": 11900,
+    "compare_at_price": 0,
+    "available": false,
+    "inventory_quantity": 0,
+    "weight": 450
+   },
+   {
+    "id": 10085,
+    "title": "Blue / XL",
+    "option1": "Blue",
+    "option2": "XL",
+    "options": [
+     "Blue",
+     "XL"
+    ],
+    "sku": "VS-009-05",
+    "price": 11900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 16,
+    "weight": 450
+   }
+  ],
+  "available": true,
+  "related": [
+   10,
+   14,
+   19
+  ],
+  "backdrop": "#2f3b4a",
+  "number": "09",
+  "ghost": "SHIRTING",
+  "moods": [
+   "work"
+  ],
+  "photo": "/assets/product-striped-oxford-shirt.jpg"
+ },
+ {
+  "id": 10,
+  "handle": "washed-linen-shirt",
+  "title": "Washed Linen Shirt",
+  "type": "Shirts",
+  "description": "Washed Linen Shirt in olive, designed around a clean silhouette and considered proportions. Easy fit. Made from 100% linen for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 12500,
+  "compare_at_price": 0,
+  "tags": [
+   "unisex",
+   "shirts",
+   "men",
+   "women",
+   "best-sellers"
+  ],
+  "url": "/products/washed-linen-shirt",
+  "color": "Olive",
+  "color_hex": "#77764f",
+  "fabric": "100% linen",
+  "fit": "Easy fit",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Washed Linen Shirt | VELMONT STUDIO",
+  "seo_description": "Washed Linen Shirt in olive, designed around a clean silhouette and considered proportions. Easy fit. Made from 100% linen for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-washed-linen-shirt.webp",
+   "alt": "Washed Linen Shirt in Olive",
+   "width": 944,
+   "height": 1035
+  },
+  "images": [
+   "/assets/cut-washed-linen-shirt.webp",
+   "/assets/product-washed-linen-shirt-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10091,
+    "title": "Olive / XS",
+    "option1": "Olive",
+    "option2": "XS",
+    "options": [
+     "Olive",
+     "XS"
+    ],
+    "sku": "VS-010-01",
+    "price": 12500,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 15,
+    "weight": 450
+   },
+   {
+    "id": 10092,
+    "title": "Olive / S",
+    "option1": "Olive",
+    "option2": "S",
+    "options": [
+     "Olive",
+     "S"
+    ],
+    "sku": "VS-010-02",
+    "price": 12500,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 16,
+    "weight": 450
+   },
+   {
+    "id": 10093,
+    "title": "Olive / M",
+    "option1": "Olive",
+    "option2": "M",
+    "options": [
+     "Olive",
+     "M"
+    ],
+    "sku": "VS-010-03",
+    "price": 12500,
+    "compare_at_price": 0,
+    "available": false,
+    "inventory_quantity": 0,
+    "weight": 450
+   },
+   {
+    "id": 10094,
+    "title": "Olive / L",
+    "option1": "Olive",
+    "option2": "L",
+    "options": [
+     "Olive",
+     "L"
+    ],
+    "sku": "VS-010-04",
+    "price": 12500,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 18,
+    "weight": 450
+   },
+   {
+    "id": 10095,
+    "title": "Olive / XL",
+    "option1": "Olive",
+    "option2": "XL",
+    "options": [
+     "Olive",
+     "XL"
+    ],
+    "sku": "VS-010-05",
+    "price": 12500,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 19,
+    "weight": 450
+   }
+  ],
+  "available": true,
+  "related": [
+   11,
+   15,
+   20
+  ],
+  "backdrop": "#dcc08f",
+  "number": "10",
+  "ghost": "SHIRTING",
+  "moods": [
+   "work"
+  ],
+  "photo": "/assets/product-washed-linen-shirt.jpg"
+ },
+ {
+  "id": 11,
+  "handle": "fluid-satin-shirt",
+  "title": "Fluid Satin Shirt",
+  "type": "Shirts",
+  "description": "Fluid Satin Shirt in black, designed around a clean silhouette and considered proportions. Fluid fit. Made from 100% viscose for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 14900,
+  "compare_at_price": 0,
+  "tags": [
+   "women",
+   "shirts",
+   "new-arrivals"
+  ],
+  "url": "/products/fluid-satin-shirt",
+  "color": "Black",
+  "color_hex": "#292927",
+  "fabric": "100% viscose",
+  "fit": "Fluid fit",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Fluid Satin Shirt | VELMONT STUDIO",
+  "seo_description": "Fluid Satin Shirt in black, designed around a clean silhouette and considered proportions. Fluid fit. Made from 100% viscose for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-fluid-satin-shirt.webp",
+   "alt": "Fluid Satin Shirt in Black",
+   "width": 932,
+   "height": 996
+  },
+  "images": [
+   "/assets/cut-fluid-satin-shirt.webp",
+   "/assets/product-fluid-satin-shirt-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10101,
+    "title": "Black / XS",
+    "option1": "Black",
+    "option2": "XS",
+    "options": [
+     "Black",
+     "XS"
+    ],
+    "sku": "VS-011-01",
+    "price": 14900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 18,
+    "weight": 450
+   },
+   {
+    "id": 10102,
+    "title": "Black / S",
+    "option1": "Black",
+    "option2": "S",
+    "options": [
+     "Black",
+     "S"
+    ],
+    "sku": "VS-011-02",
+    "price": 14900,
+    "compare_at_price": 0,
+    "available": false,
+    "inventory_quantity": 0,
+    "weight": 450
+   },
+   {
+    "id": 10103,
+    "title": "Black / M",
+    "option1": "Black",
+    "option2": "M",
+    "options": [
+     "Black",
+     "M"
+    ],
+    "sku": "VS-011-03",
+    "price": 14900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 20,
+    "weight": 450
+   },
+   {
+    "id": 10104,
+    "title": "Black / L",
+    "option1": "Black",
+    "option2": "L",
+    "options": [
+     "Black",
+     "L"
+    ],
+    "sku": "VS-011-04",
+    "price": 14900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 21,
+    "weight": 450
+   },
+   {
+    "id": 10105,
+    "title": "Black / XL",
+    "option1": "Black",
+    "option2": "XL",
+    "options": [
+     "Black",
+     "XL"
+    ],
+    "sku": "VS-011-05",
+    "price": 14900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 5,
+    "weight": 450
+   }
+  ],
+  "available": true,
+  "related": [
+   12,
+   16,
+   21
+  ],
+  "backdrop": "#6f7f62",
+  "number": "11",
+  "ghost": "SHIRTING",
+  "moods": [
+   "evening",
+   "work"
+  ],
+  "photo": "/assets/product-fluid-satin-shirt.jpg"
+ },
+ {
+  "id": 12,
+  "handle": "sand-knit-crew",
+  "title": "Sand Knit Crew",
+  "type": "Knitwear",
+  "description": "Sand Knit Crew in sand, designed around a clean silhouette and considered proportions. Relaxed fit. Made from 80% wool, 20% nylon for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 14900,
+  "compare_at_price": 0,
+  "tags": [
+   "unisex",
+   "knitwear",
+   "men",
+   "women"
+  ],
+  "url": "/products/sand-knit-crew",
+  "color": "Sand",
+  "color_hex": "#c8b89b",
+  "fabric": "80% wool, 20% nylon",
+  "fit": "Relaxed fit",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Sand Knit Crew | VELMONT STUDIO",
+  "seo_description": "Sand Knit Crew in sand, designed around a clean silhouette and considered proportions. Relaxed fit. Made from 80% wool, 20% nylon for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-sand-knit-crew.webp",
+   "alt": "Sand Knit Crew in Sand",
+   "width": 934,
+   "height": 943
+  },
+  "images": [
+   "/assets/cut-sand-knit-crew.webp",
+   "/assets/product-sand-knit-crew-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10111,
+    "title": "Sand / XS",
+    "option1": "Sand",
+    "option2": "XS",
+    "options": [
+     "Sand",
+     "XS"
+    ],
+    "sku": "VS-012-01",
+    "price": 14900,
+    "compare_at_price": 0,
+    "available": false,
+    "inventory_quantity": 0,
+    "weight": 450
+   },
+   {
+    "id": 10112,
+    "title": "Sand / S",
+    "option1": "Sand",
+    "option2": "S",
+    "options": [
+     "Sand",
+     "S"
+    ],
+    "sku": "VS-012-02",
+    "price": 14900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 5,
+    "weight": 450
+   },
+   {
+    "id": 10113,
+    "title": "Sand / M",
+    "option1": "Sand",
+    "option2": "M",
+    "options": [
+     "Sand",
+     "M"
+    ],
+    "sku": "VS-012-03",
+    "price": 14900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 6,
+    "weight": 450
+   },
+   {
+    "id": 10114,
+    "title": "Sand / L",
+    "option1": "Sand",
+    "option2": "L",
+    "options": [
+     "Sand",
+     "L"
+    ],
+    "sku": "VS-012-04",
+    "price": 14900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 7,
+    "weight": 450
+   },
+   {
+    "id": 10115,
+    "title": "Sand / XL",
+    "option1": "Sand",
+    "option2": "XL",
+    "options": [
+     "Sand",
+     "XL"
+    ],
+    "sku": "VS-012-05",
+    "price": 14900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 8,
+    "weight": 450
+   }
+  ],
+  "available": true,
+  "related": [
+   13,
+   17,
+   22
+  ],
+  "backdrop": "#cdd2d6",
+  "number": "12",
+  "ghost": "KNIT",
+  "moods": [
+   "layer",
+   "travel"
+  ],
+  "photo": "/assets/product-sand-knit-crew.jpg"
+ },
+ {
+  "id": 13,
+  "handle": "merino-rib-knit",
+  "title": "Merino Rib Knit",
+  "type": "Knitwear",
+  "description": "Merino Rib Knit in oat, designed around a clean silhouette and considered proportions. Generous fit. Made from 100% merino wool for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 17900,
+  "compare_at_price": 0,
+  "tags": [
+   "women",
+   "knitwear",
+   "best-sellers"
+  ],
+  "url": "/products/merino-rib-knit",
+  "color": "Oat",
+  "color_hex": "#c2b49d",
+  "fabric": "100% merino wool",
+  "fit": "Generous fit",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Merino Rib Knit | VELMONT STUDIO",
+  "seo_description": "Merino Rib Knit in oat, designed around a clean silhouette and considered proportions. Generous fit. Made from 100% merino wool for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-merino-rib-knit.webp",
+   "alt": "Merino Rib Knit in Oat",
+   "width": 948,
+   "height": 1008
+  },
+  "images": [
+   "/assets/cut-merino-rib-knit.webp",
+   "/assets/product-merino-rib-knit-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10121,
+    "title": "Oat / XS",
+    "option1": "Oat",
+    "option2": "XS",
+    "options": [
+     "Oat",
+     "XS"
+    ],
+    "sku": "VS-013-01",
+    "price": 17900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 7,
+    "weight": 450
+   },
+   {
+    "id": 10122,
+    "title": "Oat / S",
+    "option1": "Oat",
+    "option2": "S",
+    "options": [
+     "Oat",
+     "S"
+    ],
+    "sku": "VS-013-02",
+    "price": 17900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 8,
+    "weight": 450
+   },
+   {
+    "id": 10123,
+    "title": "Oat / M",
+    "option1": "Oat",
+    "option2": "M",
+    "options": [
+     "Oat",
+     "M"
+    ],
+    "sku": "VS-013-03",
+    "price": 17900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 9,
+    "weight": 450
+   },
+   {
+    "id": 10124,
+    "title": "Oat / L",
+    "option1": "Oat",
+    "option2": "L",
+    "options": [
+     "Oat",
+     "L"
+    ],
+    "sku": "VS-013-04",
+    "price": 17900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 10,
+    "weight": 450
+   },
+   {
+    "id": 10125,
+    "title": "Oat / XL",
+    "option1": "Oat",
+    "option2": "XL",
+    "options": [
+     "Oat",
+     "XL"
+    ],
+    "sku": "VS-013-05",
+    "price": 17900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 11,
+    "weight": 450
+   }
+  ],
+  "available": true,
+  "related": [
+   14,
+   18,
+   23
+  ],
+  "backdrop": "#4a2a24",
+  "number": "13",
+  "ghost": "KNIT",
+  "moods": [
+   "layer",
+   "travel"
+  ],
+  "photo": "/assets/product-merino-rib-knit.jpg"
+ },
+ {
+  "id": 14,
+  "handle": "brushed-studio-hoodie",
+  "title": "Brushed Studio Hoodie",
+  "type": "Knitwear",
+  "description": "Brushed Studio Hoodie in charcoal, designed around a clean silhouette and considered proportions. Oversized fit. Made from 85% cotton, 15% polyester for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 11900,
+  "compare_at_price": 0,
+  "tags": [
+   "unisex",
+   "knitwear",
+   "men",
+   "women",
+   "new-arrivals"
+  ],
+  "url": "/products/brushed-studio-hoodie",
+  "color": "Charcoal",
+  "color_hex": "#454541",
+  "fabric": "85% cotton, 15% polyester",
+  "fit": "Oversized fit",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Brushed Studio Hoodie | VELMONT STUDIO",
+  "seo_description": "Brushed Studio Hoodie in charcoal, designed around a clean silhouette and considered proportions. Oversized fit. Made from 85% cotton, 15% polyester for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-brushed-studio-hoodie.webp",
+   "alt": "Brushed Studio Hoodie in Charcoal",
+   "width": 946,
+   "height": 1015
+  },
+  "images": [
+   "/assets/cut-brushed-studio-hoodie.webp",
+   "/assets/product-brushed-studio-hoodie-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10131,
+    "title": "Charcoal / XS",
+    "option1": "Charcoal",
+    "option2": "XS",
+    "options": [
+     "Charcoal",
+     "XS"
+    ],
+    "sku": "VS-014-01",
+    "price": 11900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 10,
+    "weight": 450
+   },
+   {
+    "id": 10132,
+    "title": "Charcoal / S",
+    "option1": "Charcoal",
+    "option2": "S",
+    "options": [
+     "Charcoal",
+     "S"
+    ],
+    "sku": "VS-014-02",
+    "price": 11900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 11,
+    "weight": 450
+   },
+   {
+    "id": 10133,
+    "title": "Charcoal / M",
+    "option1": "Charcoal",
+    "option2": "M",
+    "options": [
+     "Charcoal",
+     "M"
+    ],
+    "sku": "VS-014-03",
+    "price": 11900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 12,
+    "weight": 450
+   },
+   {
+    "id": 10134,
+    "title": "Charcoal / L",
+    "option1": "Charcoal",
+    "option2": "L",
+    "options": [
+     "Charcoal",
+     "L"
+    ],
+    "sku": "VS-014-04",
+    "price": 11900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 13,
+    "weight": 450
+   },
+   {
+    "id": 10135,
+    "title": "Charcoal / XL",
+    "option1": "Charcoal",
+    "option2": "XL",
+    "options": [
+     "Charcoal",
+     "XL"
+    ],
+    "sku": "VS-014-05",
+    "price": 11900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 14,
+    "weight": 450
+   }
+  ],
+  "available": true,
+  "related": [
+   15,
+   19,
+   24
+  ],
+  "backdrop": "#d9cfbd",
+  "number": "14",
+  "ghost": "KNIT",
+  "moods": [
+   "layer",
+   "travel"
+  ],
+  "photo": "/assets/product-brushed-studio-hoodie.jpg"
+ },
+ {
+  "id": 15,
+  "handle": "loopback-sweatshirt",
+  "title": "Loopback Sweatshirt",
+  "type": "Knitwear",
+  "description": "Loopback Sweatshirt in ivory, designed around a clean silhouette and considered proportions. Relaxed fit. Made from 100% cotton for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 9900,
+  "compare_at_price": 0,
+  "tags": [
+   "unisex",
+   "knitwear",
+   "men",
+   "women"
+  ],
+  "url": "/products/loopback-sweatshirt",
+  "color": "Ivory",
+  "color_hex": "#e8e2d2",
+  "fabric": "100% cotton",
+  "fit": "Relaxed fit",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Loopback Sweatshirt | VELMONT STUDIO",
+  "seo_description": "Loopback Sweatshirt in ivory, designed around a clean silhouette and considered proportions. Relaxed fit. Made from 100% cotton for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-loopback-sweatshirt.webp",
+   "alt": "Loopback Sweatshirt in Ivory",
+   "width": 958,
+   "height": 994
+  },
+  "images": [
+   "/assets/cut-loopback-sweatshirt.webp",
+   "/assets/product-loopback-sweatshirt-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10141,
+    "title": "Ivory / XS",
+    "option1": "Ivory",
+    "option2": "XS",
+    "options": [
+     "Ivory",
+     "XS"
+    ],
+    "sku": "VS-015-01",
+    "price": 9900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 13,
+    "weight": 450
+   },
+   {
+    "id": 10142,
+    "title": "Ivory / S",
+    "option1": "Ivory",
+    "option2": "S",
+    "options": [
+     "Ivory",
+     "S"
+    ],
+    "sku": "VS-015-02",
+    "price": 9900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 14,
+    "weight": 450
+   },
+   {
+    "id": 10143,
+    "title": "Ivory / M",
+    "option1": "Ivory",
+    "option2": "M",
+    "options": [
+     "Ivory",
+     "M"
+    ],
+    "sku": "VS-015-03",
+    "price": 9900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 15,
+    "weight": 450
+   },
+   {
+    "id": 10144,
+    "title": "Ivory / L",
+    "option1": "Ivory",
+    "option2": "L",
+    "options": [
+     "Ivory",
+     "L"
+    ],
+    "sku": "VS-015-04",
+    "price": 9900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 16,
+    "weight": 450
+   },
+   {
+    "id": 10145,
+    "title": "Ivory / XL",
+    "option1": "Ivory",
+    "option2": "XL",
+    "options": [
+     "Ivory",
+     "XL"
+    ],
+    "sku": "VS-015-05",
+    "price": 9900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 17,
+    "weight": 450
+   }
+  ],
+  "available": true,
+  "related": [
+   16,
+   20,
+   25
+  ],
+  "backdrop": "#2f3b4a",
+  "number": "15",
+  "ghost": "KNIT",
+  "moods": [
+   "layer",
+   "travel"
+  ],
+  "photo": "/assets/product-loopback-sweatshirt.jpg"
+ },
+ {
+  "id": 16,
+  "handle": "soft-wool-cardigan",
+  "title": "Soft Wool Cardigan",
+  "type": "Knitwear",
+  "description": "Soft Wool Cardigan in espresso, designed around a clean silhouette and considered proportions. Relaxed fit. Made from 80% wool, 20% nylon for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 18500,
+  "compare_at_price": 0,
+  "tags": [
+   "women",
+   "knitwear",
+   "best-sellers"
+  ],
+  "url": "/products/soft-wool-cardigan",
+  "color": "Espresso",
+  "color_hex": "#74513c",
+  "fabric": "80% wool, 20% nylon",
+  "fit": "Relaxed fit",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Soft Wool Cardigan | VELMONT STUDIO",
+  "seo_description": "Soft Wool Cardigan in espresso, designed around a clean silhouette and considered proportions. Relaxed fit. Made from 80% wool, 20% nylon for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-soft-wool-cardigan.webp",
+   "alt": "Soft Wool Cardigan in Espresso",
+   "width": 968,
+   "height": 952
+  },
+  "images": [
+   "/assets/cut-soft-wool-cardigan.webp",
+   "/assets/product-soft-wool-cardigan-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10151,
+    "title": "Espresso / XS",
+    "option1": "Espresso",
+    "option2": "XS",
+    "options": [
+     "Espresso",
+     "XS"
+    ],
+    "sku": "VS-016-01",
+    "price": 18500,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 16,
+    "weight": 450
+   },
+   {
+    "id": 10152,
+    "title": "Espresso / S",
+    "option1": "Espresso",
+    "option2": "S",
+    "options": [
+     "Espresso",
+     "S"
+    ],
+    "sku": "VS-016-02",
+    "price": 18500,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 17,
+    "weight": 450
+   },
+   {
+    "id": 10153,
+    "title": "Espresso / M",
+    "option1": "Espresso",
+    "option2": "M",
+    "options": [
+     "Espresso",
+     "M"
+    ],
+    "sku": "VS-016-03",
+    "price": 18500,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 18,
+    "weight": 450
+   },
+   {
+    "id": 10154,
+    "title": "Espresso / L",
+    "option1": "Espresso",
+    "option2": "L",
+    "options": [
+     "Espresso",
+     "L"
+    ],
+    "sku": "VS-016-04",
+    "price": 18500,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 19,
+    "weight": 450
+   },
+   {
+    "id": 10155,
+    "title": "Espresso / XL",
+    "option1": "Espresso",
+    "option2": "XL",
+    "options": [
+     "Espresso",
+     "XL"
+    ],
+    "sku": "VS-016-05",
+    "price": 18500,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 20,
+    "weight": 450
+   }
+  ],
+  "available": true,
+  "related": [
+   17,
+   21,
+   26
+  ],
+  "backdrop": "#d9cfbd",
+  "number": "16",
+  "ghost": "KNIT",
+  "moods": [
+   "layer",
+   "travel"
+  ],
+  "photo": "/assets/product-soft-wool-cardigan.jpg"
+ },
+ {
+  "id": 17,
+  "handle": "linen-tailored-trouser",
+  "title": "Linen Tailored Trouser",
+  "type": "Trousers",
+  "description": "Linen Tailored Trouser in sand, designed around a clean silhouette and considered proportions. Wide straight leg. Made from 100% linen for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 15900,
+  "compare_at_price": 19900,
+  "tags": [
+   "women",
+   "trousers",
+   "new-arrivals",
+   "sale"
+  ],
+  "url": "/products/linen-tailored-trouser",
+  "color": "Sand",
+  "color_hex": "#c8b89b",
+  "fabric": "100% linen",
+  "fit": "Wide straight leg",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Linen Tailored Trouser | VELMONT STUDIO",
+  "seo_description": "Linen Tailored Trouser in sand, designed around a clean silhouette and considered proportions. Wide straight leg. Made from 100% linen for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-linen-tailored-trouser.webp",
+   "alt": "Linen Tailored Trouser in Sand",
+   "width": 593,
+   "height": 1055
+  },
+  "images": [
+   "/assets/cut-linen-tailored-trouser.webp",
+   "/assets/product-linen-tailored-trouser-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10161,
+    "title": "Sand / XS",
+    "option1": "Sand",
+    "option2": "XS",
+    "options": [
+     "Sand",
+     "XS"
+    ],
+    "sku": "VS-017-01",
+    "price": 15900,
+    "compare_at_price": 19900,
+    "available": true,
+    "inventory_quantity": 19,
+    "weight": 450
+   },
+   {
+    "id": 10162,
+    "title": "Sand / S",
+    "option1": "Sand",
+    "option2": "S",
+    "options": [
+     "Sand",
+     "S"
+    ],
+    "sku": "VS-017-02",
+    "price": 15900,
+    "compare_at_price": 19900,
+    "available": true,
+    "inventory_quantity": 20,
+    "weight": 450
+   },
+   {
+    "id": 10163,
+    "title": "Sand / M",
+    "option1": "Sand",
+    "option2": "M",
+    "options": [
+     "Sand",
+     "M"
+    ],
+    "sku": "VS-017-03",
+    "price": 15900,
+    "compare_at_price": 19900,
+    "available": true,
+    "inventory_quantity": 21,
+    "weight": 450
+   },
+   {
+    "id": 10164,
+    "title": "Sand / L",
+    "option1": "Sand",
+    "option2": "L",
+    "options": [
+     "Sand",
+     "L"
+    ],
+    "sku": "VS-017-04",
+    "price": 15900,
+    "compare_at_price": 19900,
+    "available": true,
+    "inventory_quantity": 5,
+    "weight": 450
+   },
+   {
+    "id": 10165,
+    "title": "Sand / XL",
+    "option1": "Sand",
+    "option2": "XL",
+    "options": [
+     "Sand",
+     "XL"
+    ],
+    "sku": "VS-017-05",
+    "price": 15900,
+    "compare_at_price": 19900,
+    "available": true,
+    "inventory_quantity": 6,
+    "weight": 450
+   }
+  ],
+  "available": true,
+  "related": [
+   18,
+   22,
+   27
+  ],
+  "backdrop": "#2f3b4a",
+  "number": "17",
+  "ghost": "TAILORING",
+  "moods": [
+   "work"
+  ],
+  "photo": "/assets/product-linen-tailored-trouser.jpg"
+ },
+ {
+  "id": 18,
+  "handle": "straight-black-denim",
+  "title": "Straight Black Denim",
+  "type": "Trousers",
+  "description": "Straight Black Denim in black, designed around a clean silhouette and considered proportions. Straight leg. Made from 100% cotton for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 12900,
+  "compare_at_price": 15900,
+  "tags": [
+   "unisex",
+   "trousers",
+   "men",
+   "women",
+   "sale"
+  ],
+  "url": "/products/straight-black-denim",
+  "color": "Black",
+  "color_hex": "#292927",
+  "fabric": "100% cotton",
+  "fit": "Straight leg",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Straight Black Denim | VELMONT STUDIO",
+  "seo_description": "Straight Black Denim in black, designed around a clean silhouette and considered proportions. Straight leg. Made from 100% cotton for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-straight-black-denim.webp",
+   "alt": "Straight Black Denim in Black",
+   "width": 660,
+   "height": 1084
+  },
+  "images": [
+   "/assets/cut-straight-black-denim.webp",
+   "/assets/product-straight-black-denim-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10171,
+    "title": "Black / XS",
+    "option1": "Black",
+    "option2": "XS",
+    "options": [
+     "Black",
+     "XS"
+    ],
+    "sku": "VS-018-01",
+    "price": 12900,
+    "compare_at_price": 15900,
+    "available": true,
+    "inventory_quantity": 5,
+    "weight": 450
+   },
+   {
+    "id": 10172,
+    "title": "Black / S",
+    "option1": "Black",
+    "option2": "S",
+    "options": [
+     "Black",
+     "S"
+    ],
+    "sku": "VS-018-02",
+    "price": 12900,
+    "compare_at_price": 15900,
+    "available": true,
+    "inventory_quantity": 6,
+    "weight": 450
+   },
+   {
+    "id": 10173,
+    "title": "Black / M",
+    "option1": "Black",
+    "option2": "M",
+    "options": [
+     "Black",
+     "M"
+    ],
+    "sku": "VS-018-03",
+    "price": 12900,
+    "compare_at_price": 15900,
+    "available": true,
+    "inventory_quantity": 7,
+    "weight": 450
+   },
+   {
+    "id": 10174,
+    "title": "Black / L",
+    "option1": "Black",
+    "option2": "L",
+    "options": [
+     "Black",
+     "L"
+    ],
+    "sku": "VS-018-04",
+    "price": 12900,
+    "compare_at_price": 15900,
+    "available": true,
+    "inventory_quantity": 8,
+    "weight": 450
+   },
+   {
+    "id": 10175,
+    "title": "Black / XL",
+    "option1": "Black",
+    "option2": "XL",
+    "options": [
+     "Black",
+     "XL"
+    ],
+    "sku": "VS-018-05",
+    "price": 12900,
+    "compare_at_price": 15900,
+    "available": true,
+    "inventory_quantity": 9,
+    "weight": 450
+   }
+  ],
+  "available": true,
+  "related": [
+   19,
+   23,
+   28
+  ],
+  "backdrop": "#d9cfbd",
+  "number": "18",
+  "ghost": "TAILORING",
+  "moods": [
+   "weekend",
+   "work"
+  ],
+  "photo": "/assets/product-straight-black-denim.jpg"
+ },
+ {
+  "id": 19,
+  "handle": "pleated-wool-trouser",
+  "title": "Pleated Wool Trouser",
+  "type": "Trousers",
+  "description": "Pleated Wool Trouser in charcoal, designed around a clean silhouette and considered proportions. Relaxed tapered leg. Made from 70% wool, 30% polyester for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 18900,
+  "compare_at_price": 0,
+  "tags": [
+   "men",
+   "trousers",
+   "best-sellers"
+  ],
+  "url": "/products/pleated-wool-trouser",
+  "color": "Charcoal",
+  "color_hex": "#454541",
+  "fabric": "70% wool, 30% polyester",
+  "fit": "Relaxed tapered leg",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Pleated Wool Trouser | VELMONT STUDIO",
+  "seo_description": "Pleated Wool Trouser in charcoal, designed around a clean silhouette and considered proportions. Relaxed tapered leg. Made from 70% wool, 30% polyester for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-pleated-wool-trouser.webp",
+   "alt": "Pleated Wool Trouser in Charcoal",
+   "width": 593,
+   "height": 1081
+  },
+  "images": [
+   "/assets/cut-pleated-wool-trouser.webp",
+   "/assets/product-pleated-wool-trouser-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10181,
+    "title": "Charcoal / XS",
+    "option1": "Charcoal",
+    "option2": "XS",
+    "options": [
+     "Charcoal",
+     "XS"
+    ],
+    "sku": "VS-019-01",
+    "price": 18900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 8,
+    "weight": 450
+   },
+   {
+    "id": 10182,
+    "title": "Charcoal / S",
+    "option1": "Charcoal",
+    "option2": "S",
+    "options": [
+     "Charcoal",
+     "S"
+    ],
+    "sku": "VS-019-02",
+    "price": 18900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 9,
+    "weight": 450
+   },
+   {
+    "id": 10183,
+    "title": "Charcoal / M",
+    "option1": "Charcoal",
+    "option2": "M",
+    "options": [
+     "Charcoal",
+     "M"
+    ],
+    "sku": "VS-019-03",
+    "price": 18900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 10,
+    "weight": 450
+   },
+   {
+    "id": 10184,
+    "title": "Charcoal / L",
+    "option1": "Charcoal",
+    "option2": "L",
+    "options": [
+     "Charcoal",
+     "L"
+    ],
+    "sku": "VS-019-04",
+    "price": 18900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 11,
+    "weight": 450
+   },
+   {
+    "id": 10185,
+    "title": "Charcoal / XL",
+    "option1": "Charcoal",
+    "option2": "XL",
+    "options": [
+     "Charcoal",
+     "XL"
+    ],
+    "sku": "VS-019-05",
+    "price": 18900,
+    "compare_at_price": 0,
+    "available": false,
+    "inventory_quantity": 0,
+    "weight": 450
+   }
+  ],
+  "available": true,
+  "related": [
+   20,
+   24,
+   29
+  ],
+  "backdrop": "#d8b4a6",
+  "number": "19",
+  "ghost": "TAILORING",
+  "moods": [
+   "work"
+  ],
+  "photo": "/assets/product-pleated-wool-trouser.jpg"
+ },
+ {
+  "id": 20,
+  "handle": "vintage-straight-jean",
+  "title": "Vintage Straight Jean",
+  "type": "Trousers",
+  "description": "Vintage Straight Jean in blue, designed around a clean silhouette and considered proportions. Straight leg. Made from 100% cotton for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 13900,
+  "compare_at_price": 0,
+  "tags": [
+   "unisex",
+   "trousers",
+   "men",
+   "women",
+   "new-arrivals"
+  ],
+  "url": "/products/vintage-straight-jean",
+  "color": "Blue",
+  "color_hex": "#64829e",
+  "fabric": "100% cotton",
+  "fit": "Straight leg",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Vintage Straight Jean | VELMONT STUDIO",
+  "seo_description": "Vintage Straight Jean in blue, designed around a clean silhouette and considered proportions. Straight leg. Made from 100% cotton for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-vintage-straight-jean.webp",
+   "alt": "Vintage Straight Jean in Blue",
+   "width": 584,
+   "height": 1065
+  },
+  "images": [
+   "/assets/cut-vintage-straight-jean.webp",
+   "/assets/product-vintage-straight-jean-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10191,
+    "title": "Blue / XS",
+    "option1": "Blue",
+    "option2": "XS",
+    "options": [
+     "Blue",
+     "XS"
+    ],
+    "sku": "VS-020-01",
+    "price": 13900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 11,
+    "weight": 450
+   },
+   {
+    "id": 10192,
+    "title": "Blue / S",
+    "option1": "Blue",
+    "option2": "S",
+    "options": [
+     "Blue",
+     "S"
+    ],
+    "sku": "VS-020-02",
+    "price": 13900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 12,
+    "weight": 450
+   },
+   {
+    "id": 10193,
+    "title": "Blue / M",
+    "option1": "Blue",
+    "option2": "M",
+    "options": [
+     "Blue",
+     "M"
+    ],
+    "sku": "VS-020-03",
+    "price": 13900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 13,
+    "weight": 450
+   },
+   {
+    "id": 10194,
+    "title": "Blue / L",
+    "option1": "Blue",
+    "option2": "L",
+    "options": [
+     "Blue",
+     "L"
+    ],
+    "sku": "VS-020-04",
+    "price": 13900,
+    "compare_at_price": 0,
+    "available": false,
+    "inventory_quantity": 0,
+    "weight": 450
+   },
+   {
+    "id": 10195,
+    "title": "Blue / XL",
+    "option1": "Blue",
+    "option2": "XL",
+    "options": [
+     "Blue",
+     "XL"
+    ],
+    "sku": "VS-020-05",
+    "price": 13900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 15,
+    "weight": 450
+   }
+  ],
+  "available": true,
+  "related": [
+   21,
+   25,
+   30
+  ],
+  "backdrop": "#a9b3a0",
+  "number": "20",
+  "ghost": "TAILORING",
+  "moods": [
+   "work"
+  ],
+  "photo": "/assets/product-vintage-straight-jean.jpg"
+ },
+ {
+  "id": 21,
+  "handle": "wide-utility-trouser",
+  "title": "Wide Utility Trouser",
+  "type": "Trousers",
+  "description": "Wide Utility Trouser in olive, designed around a clean silhouette and considered proportions. Wide leg. Made from 100% cotton for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 14500,
+  "compare_at_price": 0,
+  "tags": [
+   "women",
+   "trousers"
+  ],
+  "url": "/products/wide-utility-trouser",
+  "color": "Olive",
+  "color_hex": "#77764f",
+  "fabric": "100% cotton",
+  "fit": "Wide leg",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Wide Utility Trouser | VELMONT STUDIO",
+  "seo_description": "Wide Utility Trouser in olive, designed around a clean silhouette and considered proportions. Wide leg. Made from 100% cotton for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-wide-utility-trouser.webp",
+   "alt": "Wide Utility Trouser in Olive",
+   "width": 713,
+   "height": 1069
+  },
+  "images": [
+   "/assets/cut-wide-utility-trouser.webp",
+   "/assets/product-wide-utility-trouser-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10201,
+    "title": "Olive / XS",
+    "option1": "Olive",
+    "option2": "XS",
+    "options": [
+     "Olive",
+     "XS"
+    ],
+    "sku": "VS-021-01",
+    "price": 14500,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 14,
+    "weight": 450
+   },
+   {
+    "id": 10202,
+    "title": "Olive / S",
+    "option1": "Olive",
+    "option2": "S",
+    "options": [
+     "Olive",
+     "S"
+    ],
+    "sku": "VS-021-02",
+    "price": 14500,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 15,
+    "weight": 450
+   },
+   {
+    "id": 10203,
+    "title": "Olive / M",
+    "option1": "Olive",
+    "option2": "M",
+    "options": [
+     "Olive",
+     "M"
+    ],
+    "sku": "VS-021-03",
+    "price": 14500,
+    "compare_at_price": 0,
+    "available": false,
+    "inventory_quantity": 0,
+    "weight": 450
+   },
+   {
+    "id": 10204,
+    "title": "Olive / L",
+    "option1": "Olive",
+    "option2": "L",
+    "options": [
+     "Olive",
+     "L"
+    ],
+    "sku": "VS-021-04",
+    "price": 14500,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 17,
+    "weight": 450
+   },
+   {
+    "id": 10205,
+    "title": "Olive / XL",
+    "option1": "Olive",
+    "option2": "XL",
+    "options": [
+     "Olive",
+     "XL"
+    ],
+    "sku": "VS-021-05",
+    "price": 14500,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 18,
+    "weight": 450
+   }
+  ],
+  "available": true,
+  "related": [
+   22,
+   26,
+   1
+  ],
+  "backdrop": "#c9b79c",
+  "number": "21",
+  "ghost": "TAILORING",
+  "moods": [
+   "travel",
+   "work"
+  ],
+  "photo": "/assets/product-wide-utility-trouser.jpg"
+ },
+ {
+  "id": 22,
+  "handle": "oversized-wool-blazer",
+  "title": "Oversized Wool Blazer",
+  "type": "Outerwear",
+  "description": "Oversized Wool Blazer in charcoal, designed around a clean silhouette and considered proportions. Oversized tailoring. Made from 70% wool, 30% polyester for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 28900,
+  "compare_at_price": 0,
+  "tags": [
+   "women",
+   "outerwear",
+   "best-sellers"
+  ],
+  "url": "/products/oversized-wool-blazer",
+  "color": "Charcoal",
+  "color_hex": "#454541",
+  "fabric": "70% wool, 30% polyester",
+  "fit": "Oversized tailoring",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Oversized Wool Blazer | VELMONT STUDIO",
+  "seo_description": "Oversized Wool Blazer in charcoal, designed around a clean silhouette and considered proportions. Oversized tailoring. Made from 70% wool, 30% polyester for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-oversized-wool-blazer.webp",
+   "alt": "Oversized Wool Blazer in Charcoal",
+   "width": 1025,
+   "height": 1043
+  },
+  "images": [
+   "/assets/cut-oversized-wool-blazer.webp",
+   "/assets/product-oversized-wool-blazer-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10211,
+    "title": "Charcoal / XS",
+    "option1": "Charcoal",
+    "option2": "XS",
+    "options": [
+     "Charcoal",
+     "XS"
+    ],
+    "sku": "VS-022-01",
+    "price": 28900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 17,
+    "weight": 850
+   },
+   {
+    "id": 10212,
+    "title": "Charcoal / S",
+    "option1": "Charcoal",
+    "option2": "S",
+    "options": [
+     "Charcoal",
+     "S"
+    ],
+    "sku": "VS-022-02",
+    "price": 28900,
+    "compare_at_price": 0,
+    "available": false,
+    "inventory_quantity": 0,
+    "weight": 850
+   },
+   {
+    "id": 10213,
+    "title": "Charcoal / M",
+    "option1": "Charcoal",
+    "option2": "M",
+    "options": [
+     "Charcoal",
+     "M"
+    ],
+    "sku": "VS-022-03",
+    "price": 28900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 19,
+    "weight": 850
+   },
+   {
+    "id": 10214,
+    "title": "Charcoal / L",
+    "option1": "Charcoal",
+    "option2": "L",
+    "options": [
+     "Charcoal",
+     "L"
+    ],
+    "sku": "VS-022-04",
+    "price": 28900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 20,
+    "weight": 850
+   },
+   {
+    "id": 10215,
+    "title": "Charcoal / XL",
+    "option1": "Charcoal",
+    "option2": "XL",
+    "options": [
+     "Charcoal",
+     "XL"
+    ],
+    "sku": "VS-022-05",
+    "price": 28900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 21,
+    "weight": 850
+   }
+  ],
+  "available": true,
+  "related": [
+   23,
+   27,
+   2
+  ],
+  "backdrop": "#524f33",
+  "number": "22",
+  "ghost": "OUTER",
+  "moods": [
+   "evening",
+   "layer",
+   "work"
+  ],
+  "photo": "/assets/product-oversized-wool-blazer.jpg"
+ },
+ {
+  "id": 23,
+  "handle": "structured-overcoat",
+  "title": "Structured Overcoat",
+  "type": "Outerwear",
+  "description": "Structured Overcoat in camel, designed around a clean silhouette and considered proportions. Long relaxed fit. Made from 80% wool, 20% nylon for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 42900,
+  "compare_at_price": 0,
+  "tags": [
+   "men",
+   "outerwear",
+   "new-arrivals"
+  ],
+  "url": "/products/structured-overcoat",
+  "color": "Camel",
+  "color_hex": "#a28156",
+  "fabric": "80% wool, 20% nylon",
+  "fit": "Long relaxed fit",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Structured Overcoat | VELMONT STUDIO",
+  "seo_description": "Structured Overcoat in camel, designed around a clean silhouette and considered proportions. Long relaxed fit. Made from 80% wool, 20% nylon for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-structured-overcoat.webp",
+   "alt": "Structured Overcoat in Camel",
+   "width": 785,
+   "height": 1063
+  },
+  "images": [
+   "/assets/cut-structured-overcoat.webp",
+   "/assets/product-structured-overcoat-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10221,
+    "title": "Camel / XS",
+    "option1": "Camel",
+    "option2": "XS",
+    "options": [
+     "Camel",
+     "XS"
+    ],
+    "sku": "VS-023-01",
+    "price": 42900,
+    "compare_at_price": 0,
+    "available": false,
+    "inventory_quantity": 0,
+    "weight": 850
+   },
+   {
+    "id": 10222,
+    "title": "Camel / S",
+    "option1": "Camel",
+    "option2": "S",
+    "options": [
+     "Camel",
+     "S"
+    ],
+    "sku": "VS-023-02",
+    "price": 42900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 21,
+    "weight": 850
+   },
+   {
+    "id": 10223,
+    "title": "Camel / M",
+    "option1": "Camel",
+    "option2": "M",
+    "options": [
+     "Camel",
+     "M"
+    ],
+    "sku": "VS-023-03",
+    "price": 42900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 5,
+    "weight": 850
+   },
+   {
+    "id": 10224,
+    "title": "Camel / L",
+    "option1": "Camel",
+    "option2": "L",
+    "options": [
+     "Camel",
+     "L"
+    ],
+    "sku": "VS-023-04",
+    "price": 42900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 6,
+    "weight": 850
+   },
+   {
+    "id": 10225,
+    "title": "Camel / XL",
+    "option1": "Camel",
+    "option2": "XL",
+    "options": [
+     "Camel",
+     "XL"
+    ],
+    "sku": "VS-023-05",
+    "price": 42900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 7,
+    "weight": 850
+   }
+  ],
+  "available": true,
+  "related": [
+   24,
+   28,
+   3
+  ],
+  "backdrop": "#4a2a24",
+  "number": "23",
+  "ghost": "OUTER",
+  "moods": [
+   "layer",
+   "work"
+  ],
+  "photo": "/assets/product-structured-overcoat.jpg"
+ },
+ {
+  "id": 24,
+  "handle": "textured-work-jacket",
+  "title": "Textured Work Jacket",
+  "type": "Outerwear",
+  "description": "Textured Work Jacket in navy, designed around a clean silhouette and considered proportions. Boxy fit. Made from 100% cotton for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 24900,
+  "compare_at_price": 0,
+  "tags": [
+   "men",
+   "outerwear"
+  ],
+  "url": "/products/textured-work-jacket",
+  "color": "Navy",
+  "color_hex": "#303b4b",
+  "fabric": "100% cotton",
+  "fit": "Boxy fit",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Textured Work Jacket | VELMONT STUDIO",
+  "seo_description": "Textured Work Jacket in navy, designed around a clean silhouette and considered proportions. Boxy fit. Made from 100% cotton for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-textured-work-jacket.webp",
+   "alt": "Textured Work Jacket in Navy",
+   "width": 1031,
+   "height": 985
+  },
+  "images": [
+   "/assets/cut-textured-work-jacket.webp",
+   "/assets/product-textured-work-jacket-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10231,
+    "title": "Navy / XS",
+    "option1": "Navy",
+    "option2": "XS",
+    "options": [
+     "Navy",
+     "XS"
+    ],
+    "sku": "VS-024-01",
+    "price": 24900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 6,
+    "weight": 850
+   },
+   {
+    "id": 10232,
+    "title": "Navy / S",
+    "option1": "Navy",
+    "option2": "S",
+    "options": [
+     "Navy",
+     "S"
+    ],
+    "sku": "VS-024-02",
+    "price": 24900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 7,
+    "weight": 850
+   },
+   {
+    "id": 10233,
+    "title": "Navy / M",
+    "option1": "Navy",
+    "option2": "M",
+    "options": [
+     "Navy",
+     "M"
+    ],
+    "sku": "VS-024-03",
+    "price": 24900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 8,
+    "weight": 850
+   },
+   {
+    "id": 10234,
+    "title": "Navy / L",
+    "option1": "Navy",
+    "option2": "L",
+    "options": [
+     "Navy",
+     "L"
+    ],
+    "sku": "VS-024-04",
+    "price": 24900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 9,
+    "weight": 850
+   },
+   {
+    "id": 10235,
+    "title": "Navy / XL",
+    "option1": "Navy",
+    "option2": "XL",
+    "options": [
+     "Navy",
+     "XL"
+    ],
+    "sku": "VS-024-05",
+    "price": 24900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 10,
+    "weight": 850
+   }
+  ],
+  "available": true,
+  "related": [
+   25,
+   29,
+   4
+  ],
+  "backdrop": "#5b2a2c",
+  "number": "24",
+  "ghost": "OUTER",
+  "moods": [
+   "layer",
+   "weekend"
+  ],
+  "photo": "/assets/product-textured-work-jacket.jpg"
+ },
+ {
+  "id": 25,
+  "handle": "long-wrap-coat",
+  "title": "Long Wrap Coat",
+  "type": "Outerwear",
+  "description": "Long Wrap Coat in grey, designed around a clean silhouette and considered proportions. Belted long fit. Made from 80% wool, 20% nylon for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 46900,
+  "compare_at_price": 0,
+  "tags": [
+   "women",
+   "outerwear",
+   "best-sellers"
+  ],
+  "url": "/products/long-wrap-coat",
+  "color": "Grey",
+  "color_hex": "#8b8883",
+  "fabric": "80% wool, 20% nylon",
+  "fit": "Belted long fit",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Long Wrap Coat | VELMONT STUDIO",
+  "seo_description": "Long Wrap Coat in grey, designed around a clean silhouette and considered proportions. Belted long fit. Made from 80% wool, 20% nylon for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-long-wrap-coat.webp",
+   "alt": "Long Wrap Coat in Grey",
+   "width": 671,
+   "height": 1105
+  },
+  "images": [
+   "/assets/cut-long-wrap-coat.webp",
+   "/assets/product-long-wrap-coat-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10241,
+    "title": "Grey / XS",
+    "option1": "Grey",
+    "option2": "XS",
+    "options": [
+     "Grey",
+     "XS"
+    ],
+    "sku": "VS-025-01",
+    "price": 46900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 9,
+    "weight": 850
+   },
+   {
+    "id": 10242,
+    "title": "Grey / S",
+    "option1": "Grey",
+    "option2": "S",
+    "options": [
+     "Grey",
+     "S"
+    ],
+    "sku": "VS-025-02",
+    "price": 46900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 10,
+    "weight": 850
+   },
+   {
+    "id": 10243,
+    "title": "Grey / M",
+    "option1": "Grey",
+    "option2": "M",
+    "options": [
+     "Grey",
+     "M"
+    ],
+    "sku": "VS-025-03",
+    "price": 46900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 11,
+    "weight": 850
+   },
+   {
+    "id": 10244,
+    "title": "Grey / L",
+    "option1": "Grey",
+    "option2": "L",
+    "options": [
+     "Grey",
+     "L"
+    ],
+    "sku": "VS-025-04",
+    "price": 46900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 12,
+    "weight": 850
+   },
+   {
+    "id": 10245,
+    "title": "Grey / XL",
+    "option1": "Grey",
+    "option2": "XL",
+    "options": [
+     "Grey",
+     "XL"
+    ],
+    "sku": "VS-025-05",
+    "price": 46900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 13,
+    "weight": 850
+   }
+  ],
+  "available": true,
+  "related": [
+   26,
+   30,
+   5
+  ],
+  "backdrop": "#3b2f28",
+  "number": "25",
+  "ghost": "OUTER",
+  "moods": [
+   "layer",
+   "travel"
+  ],
+  "photo": "/assets/product-long-wrap-coat.jpg"
+ },
+ {
+  "id": 26,
+  "handle": "bias-slip-dress",
+  "title": "Bias Slip Dress",
+  "type": "Dresses & Tops",
+  "description": "Bias Slip Dress in black, designed around a clean silhouette and considered proportions. Bias-cut midi. Made from 100% viscose for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 18900,
+  "compare_at_price": 0,
+  "tags": [
+   "women",
+   "dresses-tops",
+   "new-arrivals"
+  ],
+  "url": "/products/bias-slip-dress",
+  "color": "Black",
+  "color_hex": "#292927",
+  "fabric": "100% viscose",
+  "fit": "Bias-cut midi",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Bias Slip Dress | VELMONT STUDIO",
+  "seo_description": "Bias Slip Dress in black, designed around a clean silhouette and considered proportions. Bias-cut midi. Made from 100% viscose for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-bias-slip-dress.webp",
+   "alt": "Bias Slip Dress in Black",
+   "width": 488,
+   "height": 1082
+  },
+  "images": [
+   "/assets/cut-bias-slip-dress.webp",
+   "/assets/product-bias-slip-dress-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10251,
+    "title": "Black / XS",
+    "option1": "Black",
+    "option2": "XS",
+    "options": [
+     "Black",
+     "XS"
+    ],
+    "sku": "VS-026-01",
+    "price": 18900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 12,
+    "weight": 450
+   },
+   {
+    "id": 10252,
+    "title": "Black / S",
+    "option1": "Black",
+    "option2": "S",
+    "options": [
+     "Black",
+     "S"
+    ],
+    "sku": "VS-026-02",
+    "price": 18900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 13,
+    "weight": 450
+   },
+   {
+    "id": 10253,
+    "title": "Black / M",
+    "option1": "Black",
+    "option2": "M",
+    "options": [
+     "Black",
+     "M"
+    ],
+    "sku": "VS-026-03",
+    "price": 18900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 14,
+    "weight": 450
+   },
+   {
+    "id": 10254,
+    "title": "Black / L",
+    "option1": "Black",
+    "option2": "L",
+    "options": [
+     "Black",
+     "L"
+    ],
+    "sku": "VS-026-04",
+    "price": 18900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 15,
+    "weight": 450
+   },
+   {
+    "id": 10255,
+    "title": "Black / XL",
+    "option1": "Black",
+    "option2": "XL",
+    "options": [
+     "Black",
+     "XL"
+    ],
+    "sku": "VS-026-05",
+    "price": 18900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 16,
+    "weight": 450
+   }
+  ],
+  "available": true,
+  "related": [
+   27,
+   1,
+   6
+  ],
+  "backdrop": "#5b2a2c",
+  "number": "26",
+  "ghost": "EVENING",
+  "moods": [
+   "evening"
+  ],
+  "photo": "/assets/product-bias-slip-dress.jpg"
+ },
+ {
+  "id": 27,
+  "handle": "draped-wrap-blouse",
+  "title": "Draped Wrap Blouse",
+  "type": "Dresses & Tops",
+  "description": "Draped Wrap Blouse in ivory, designed around a clean silhouette and considered proportions. Draped fit. Made from 100% viscose for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 12900,
+  "compare_at_price": 0,
+  "tags": [
+   "women",
+   "dresses-tops"
+  ],
+  "url": "/products/draped-wrap-blouse",
+  "color": "Ivory",
+  "color_hex": "#e8e2d2",
+  "fabric": "100% viscose",
+  "fit": "Draped fit",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Draped Wrap Blouse | VELMONT STUDIO",
+  "seo_description": "Draped Wrap Blouse in ivory, designed around a clean silhouette and considered proportions. Draped fit. Made from 100% viscose for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-draped-wrap-blouse.webp",
+   "alt": "Draped Wrap Blouse in Ivory",
+   "width": 834,
+   "height": 1008
+  },
+  "images": [
+   "/assets/cut-draped-wrap-blouse.webp",
+   "/assets/product-draped-wrap-blouse-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10261,
+    "title": "Ivory / XS",
+    "option1": "Ivory",
+    "option2": "XS",
+    "options": [
+     "Ivory",
+     "XS"
+    ],
+    "sku": "VS-027-01",
+    "price": 12900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 15,
+    "weight": 450
+   },
+   {
+    "id": 10262,
+    "title": "Ivory / S",
+    "option1": "Ivory",
+    "option2": "S",
+    "options": [
+     "Ivory",
+     "S"
+    ],
+    "sku": "VS-027-02",
+    "price": 12900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 16,
+    "weight": 450
+   },
+   {
+    "id": 10263,
+    "title": "Ivory / M",
+    "option1": "Ivory",
+    "option2": "M",
+    "options": [
+     "Ivory",
+     "M"
+    ],
+    "sku": "VS-027-03",
+    "price": 12900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 17,
+    "weight": 450
+   },
+   {
+    "id": 10264,
+    "title": "Ivory / L",
+    "option1": "Ivory",
+    "option2": "L",
+    "options": [
+     "Ivory",
+     "L"
+    ],
+    "sku": "VS-027-04",
+    "price": 12900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 18,
+    "weight": 450
+   },
+   {
+    "id": 10265,
+    "title": "Ivory / XL",
+    "option1": "Ivory",
+    "option2": "XL",
+    "options": [
+     "Ivory",
+     "XL"
+    ],
+    "sku": "VS-027-05",
+    "price": 12900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 19,
+    "weight": 450
+   }
+  ],
+  "available": true,
+  "related": [
+   28,
+   2,
+   7
+  ],
+  "backdrop": "#4a2a24",
+  "number": "27",
+  "ghost": "EVENING",
+  "moods": [
+   "evening"
+  ],
+  "photo": "/assets/product-draped-wrap-blouse.jpg"
+ },
+ {
+  "id": 28,
+  "handle": "sculpted-midi-dress",
+  "title": "Sculpted Midi Dress",
+  "type": "Dresses & Tops",
+  "description": "Sculpted Midi Dress in olive, designed around a clean silhouette and considered proportions. Fitted waist. Made from 97% cotton, 3% elastane for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 21900,
+  "compare_at_price": 0,
+  "tags": [
+   "women",
+   "dresses-tops",
+   "best-sellers"
+  ],
+  "url": "/products/sculpted-midi-dress",
+  "color": "Olive",
+  "color_hex": "#77764f",
+  "fabric": "97% cotton, 3% elastane",
+  "fit": "Fitted waist",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Sculpted Midi Dress | VELMONT STUDIO",
+  "seo_description": "Sculpted Midi Dress in olive, designed around a clean silhouette and considered proportions. Fitted waist. Made from 97% cotton, 3% elastane for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-sculpted-midi-dress.webp",
+   "alt": "Sculpted Midi Dress in Olive",
+   "width": 564,
+   "height": 1070
+  },
+  "images": [
+   "/assets/cut-sculpted-midi-dress.webp",
+   "/assets/product-sculpted-midi-dress-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10271,
+    "title": "Olive / XS",
+    "option1": "Olive",
+    "option2": "XS",
+    "options": [
+     "Olive",
+     "XS"
+    ],
+    "sku": "VS-028-01",
+    "price": 21900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 18,
+    "weight": 450
+   },
+   {
+    "id": 10272,
+    "title": "Olive / S",
+    "option1": "Olive",
+    "option2": "S",
+    "options": [
+     "Olive",
+     "S"
+    ],
+    "sku": "VS-028-02",
+    "price": 21900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 19,
+    "weight": 450
+   },
+   {
+    "id": 10273,
+    "title": "Olive / M",
+    "option1": "Olive",
+    "option2": "M",
+    "options": [
+     "Olive",
+     "M"
+    ],
+    "sku": "VS-028-03",
+    "price": 21900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 20,
+    "weight": 450
+   },
+   {
+    "id": 10274,
+    "title": "Olive / L",
+    "option1": "Olive",
+    "option2": "L",
+    "options": [
+     "Olive",
+     "L"
+    ],
+    "sku": "VS-028-04",
+    "price": 21900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 21,
+    "weight": 450
+   },
+   {
+    "id": 10275,
+    "title": "Olive / XL",
+    "option1": "Olive",
+    "option2": "XL",
+    "options": [
+     "Olive",
+     "XL"
+    ],
+    "sku": "VS-028-05",
+    "price": 21900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 5,
+    "weight": 450
+   }
+  ],
+  "available": true,
+  "related": [
+   29,
+   3,
+   8
+  ],
+  "backdrop": "#8fa3b5",
+  "number": "28",
+  "ghost": "EVENING",
+  "moods": [
+   "evening"
+  ],
+  "photo": "/assets/product-sculpted-midi-dress.jpg"
+ },
+ {
+  "id": 29,
+  "handle": "studio-leather-belt",
+  "title": "Studio Leather Belt",
+  "type": "Accessories",
+  "description": "Studio Leather Belt in espresso, designed around a clean silhouette and considered proportions. Adjustable fit. Made from 100% leather for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 7900,
+  "compare_at_price": 0,
+  "tags": [
+   "unisex",
+   "accessories",
+   "men",
+   "women",
+   "new-arrivals"
+  ],
+  "url": "/products/studio-leather-belt",
+  "color": "Espresso",
+  "color_hex": "#74513c",
+  "fabric": "100% leather",
+  "fit": "Adjustable fit",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Studio Leather Belt | VELMONT STUDIO",
+  "seo_description": "Studio Leather Belt in espresso, designed around a clean silhouette and considered proportions. Adjustable fit. Made from 100% leather for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-studio-leather-belt.webp",
+   "alt": "Studio Leather Belt in Espresso",
+   "width": 875,
+   "height": 319
+  },
+  "images": [
+   "/assets/cut-studio-leather-belt.webp",
+   "/assets/product-studio-leather-belt-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10281,
+    "title": "Espresso / S",
+    "option1": "Espresso",
+    "option2": "S",
+    "options": [
+     "Espresso",
+     "S"
+    ],
+    "sku": "VS-029-01",
+    "price": 7900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 21,
+    "weight": 450
+   },
+   {
+    "id": 10282,
+    "title": "Espresso / M",
+    "option1": "Espresso",
+    "option2": "M",
+    "options": [
+     "Espresso",
+     "M"
+    ],
+    "sku": "VS-029-02",
+    "price": 7900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 5,
+    "weight": 450
+   },
+   {
+    "id": 10283,
+    "title": "Espresso / L",
+    "option1": "Espresso",
+    "option2": "L",
+    "options": [
+     "Espresso",
+     "L"
+    ],
+    "sku": "VS-029-03",
+    "price": 7900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 6,
+    "weight": 450
+   }
+  ],
+  "available": true,
+  "related": [
+   30,
+   4,
+   9
+  ],
+  "backdrop": "#524f33",
+  "number": "29",
+  "ghost": "DETAIL",
+  "moods": [
+   "evening",
+   "travel",
+   "work"
+  ],
+  "photo": "/assets/product-studio-leather-belt.jpg"
+ },
+ {
+  "id": 30,
+  "handle": "canvas-carryall",
+  "title": "Canvas Carryall",
+  "type": "Accessories",
+  "description": "Canvas Carryall in sand, designed around a clean silhouette and considered proportions. One size. Made from 100% cotton canvas for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "price": 6900,
+  "compare_at_price": 0,
+  "tags": [
+   "unisex",
+   "accessories",
+   "men",
+   "women"
+  ],
+  "url": "/products/canvas-carryall",
+  "color": "Sand",
+  "color_hex": "#c8b89b",
+  "fabric": "100% cotton canvas",
+  "fit": "One size",
+  "care": "Follow the care label; wash gently or professionally clean wool and leather. Air dry away from direct heat.",
+  "seo_title": "Canvas Carryall | VELMONT STUDIO",
+  "seo_description": "Canvas Carryall in sand, designed around a clean silhouette and considered proportions. One size. Made from 100% cotton canvas for a tactile, understated finish. Pair with contrasting textures from the studio edit.",
+  "featured_image": {
+   "src": "/assets/cut-canvas-carryall.webp",
+   "alt": "Canvas Carryall in Sand",
+   "width": 739,
+   "height": 1021
+  },
+  "images": [
+   "/assets/cut-canvas-carryall.webp",
+   "/assets/product-canvas-carryall-detail.jpg"
+  ],
+  "variants": [
+   {
+    "id": 10291,
+    "title": "Sand / One size",
+    "option1": "Sand",
+    "option2": "One size",
+    "options": [
+     "Sand",
+     "One size"
+    ],
+    "sku": "VS-030-01",
+    "price": 6900,
+    "compare_at_price": 0,
+    "available": true,
+    "inventory_quantity": 7,
+    "weight": 450
+   }
+  ],
+  "available": true,
+  "related": [
+   1,
+   5,
+   10
+  ],
+  "backdrop": "#6f7f62",
+  "number": "30",
+  "ghost": "DETAIL",
+  "moods": [
+   "travel",
+   "weekend"
+  ],
+  "photo": "/assets/product-canvas-carryall.jpg"
+ }
+]
