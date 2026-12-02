@@ -1,0 +1,19 @@
+{% if section.settings.message != blank %}<aside class="announce">{% if section.settings.link %}<a href="{{ section.settings.link }}">{% endif %}{{ section.settings.message | escape }}{% if section.settings.link %}</a>{% endif %}</aside>{% endif %}
+{% schema %}
+{
+  "name": "Announcement",
+  "settings": [
+    {
+      "type": "text",
+      "id": "message",
+      "label": "Announcement",
+      "default": "EDITION 03 IS HERE — DISCOVER THE NEW COLLECTION"
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Destination"
+    }
+  ]
+}
+{% endschema %}

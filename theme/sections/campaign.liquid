@@ -1,0 +1,35 @@
+<section class="campaign"><div>{% render 'photo', photo:section.settings.image, fallback:'editorial-campaign.jpg', alt:'Seasonal studio campaign', sizes:'(max-width:700px) 100vw, 55vw' %}</div><div class="campaign-copy"><p class="eyebrow"><span class="rule"></span>SEASONAL CAMPAIGN</p><h2>{{ section.settings.heading | escape }}</h2><p>{{ section.settings.text | escape }}</p><a class="line-link" href="{{ section.settings.link | default: pages.lookbook.url | default: routes.all_products_collection_url }}">Explore the lookbook ↗</a></div></section>
+{% schema %}
+{
+  "name": "Seasonal campaign",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Photograph"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Between seasons"
+    },
+    {
+      "type": "text",
+      "id": "text",
+      "label": "Copy",
+      "default": "A study of weight and movement. Discover the pieces we reach for when the light begins to shift."
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Link"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Seasonal campaign"
+    }
+  ]
+}
+{% endschema %}

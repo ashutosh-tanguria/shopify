@@ -1,0 +1,68 @@
+<section class="wrap shelf"><div class="section-head"><div><p class="eyebrow"><span class="rule"></span>THE WARDROBE</p><h2>{{ section.settings.heading | escape }}</h2></div></div><div class="stories">{% for block in section.blocks %}{% assign group = block.settings.collection | default: collections[block.settings.fallback] %}{% assign art = 'editorial-' | append:block.settings.fallback | append:'.jpg' %}<a class="story" href="{{ group.url | default: routes.all_products_collection_url }}" {{ block.shopify_attributes }}>{% render 'photo', photo:block.settings.image, fallback:art, alt:block.settings.label, sizes:'(max-width: 700px) 90vw, 33vw' %}<span>{{ block.settings.label | escape }}</span></a>{% endfor %}</div></section>
+{% schema %}
+{
+  "name": "Collection stories",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Explore the collections"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "name": "Collection",
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Label",
+          "default": "Womenswear"
+        },
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "Collection"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Photograph"
+        },
+        {
+          "type": "select",
+          "id": "fallback",
+          "label": "Default photograph",
+          "default": "women",
+          "options": [
+            {
+              "value": "women",
+              "label": "women"
+            },
+            {
+              "value": "men",
+              "label": "men"
+            },
+            {
+              "value": "unisex",
+              "label": "unisex"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Collection stories",
+      "blocks": [
+        {
+          "type": "story"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

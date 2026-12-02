@@ -1,0 +1,117 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "Velmont Studio",
+    "theme_author": "Velmont Studio",
+    "theme_version": "2.0.0",
+    "theme_documentation_url": "https://help.shopify.com/en/manual/online-store/themes",
+    "theme_support_url": "https://help.shopify.com/en/manual/online-store/themes/theme-support"
+  },
+  {
+    "name": "Brand",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "logo",
+        "label": "Logo"
+      },
+      {
+        "type": "image_picker",
+        "id": "favicon",
+        "label": "Favicon"
+      },
+      {
+        "type": "color",
+        "id": "background",
+        "label": "Background",
+        "default": "#f9f8f4"
+      },
+      {
+        "type": "color",
+        "id": "foreground",
+        "label": "Text",
+        "default": "#242620"
+      },
+      {
+        "type": "select",
+        "id": "heading_type",
+        "label": "Heading typeface",
+        "default": "Georgia,serif",
+        "options": [
+          {
+            "value": "Georgia,serif",
+            "label": "Georgia"
+          },
+          {
+            "value": "Arial,sans-serif",
+            "label": "Arial"
+          },
+          {
+            "value": "system-ui,sans-serif",
+            "label": "System sans"
+          }
+        ]
+      },
+      {
+        "type": "select",
+        "id": "body_type",
+        "label": "Body typeface",
+        "default": "Arial,sans-serif",
+        "options": [
+          {
+            "value": "Georgia,serif",
+            "label": "Georgia"
+          },
+          {
+            "value": "Arial,sans-serif",
+            "label": "Arial"
+          },
+          {
+            "value": "system-ui,sans-serif",
+            "label": "System sans"
+          }
+        ]
+      },
+      {
+        "type": "checkbox",
+        "id": "sample_media",
+        "label": "Show included concept media for sample products without uploaded images",
+        "default": true
+      }
+    ]
+  },
+  {
+    "name": "Shopping",
+    "settings": [
+      {
+        "type": "number",
+        "id": "free_shipping",
+        "label": "Base-currency free shipping threshold",
+        "info": "Use 0 to hide. Match your shipping rates. Hidden in other currencies.",
+        "default": 0
+      },
+      {
+        "type": "url",
+        "id": "whatsapp",
+        "label": "WhatsApp support link"
+      }
+    ]
+  },
+  {
+    "name": "Motion",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "enable_motion",
+        "label": "Enable entrance animations",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_gsap",
+        "label": "Use optional GSAP asset (install first)",
+        "default": false
+      }
+    ]
+  }
+]
