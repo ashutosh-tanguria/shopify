@@ -1,0 +1,23 @@
+<section class="material-story wrap"><div class="material-text"><p class="eyebrow">06 / MATERIAL & FORM</p><h2 data-reveal>Good things<br><i>take shape.</i></h2><p>Feel the weight of a knit. The ease of a tailored trouser. The beauty of an uncomplicated silhouette.</p><a class="line-link" href="{{ collections.knitwear.url | default: routes.all_products_collection_url }}">Explore knitwear ↗</a></div><div class="material-visual">{% render 'photo', photo:section.settings.image_1, fallback:'detail-leather.jpg', alt:'Knit texture', eager:false, sizes:'100vw' %}<span>001 / TEXTURE STUDY</span></div><div class="material-visual material-secondary">{% render 'photo', photo:section.settings.image_2, fallback:'detail-linen.jpg', alt:'Tailoring texture', eager:false, sizes:'100vw' %}<span>002 / STRUCTURE STUDY</span></div></section>
+{% schema %}
+{
+  "name": "Edition Material",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image_1",
+      "label": "Texture image"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_2",
+      "label": "Tailoring image"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Edition Material"
+    }
+  ]
+}
+{% endschema %}

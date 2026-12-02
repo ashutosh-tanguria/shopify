@@ -1,0 +1,28 @@
+<section class="archive-section wrap"><div class="archive-title"><p class="eyebrow">03 / THE COLLECTIONS</p><h2 data-reveal>Find your <i>form.</i></h2></div><div class="archive-grid">{% assign handles = 'women,men,unisex' | split: ',' %}{% assign labels = 'WOMEN,MEN,UNISEX' | split: ',' %}{% assign captions = 'A softer structure.,A new uniform.,Beyond definition.' | split: ',' %}{% for h in handles %}{% assign group = collections[h] %}{% assign art = 'editorial-' | append:h | append:'.jpg' %}{% assign key = h | append:'_image' %}<a class="archive-card archive-{{ h }}" href="{{ group.url | default: routes.all_products_collection_url }}"><div class="archive-image">{% render 'photo', photo:section.settings[key], fallback:art, alt:labels[forloop.index0], sizes:'(max-width: 700px) 100vw, 40vw' %}</div><span class="archive-num">NO. 0{{ forloop.index }}</span><div class="archive-card-copy"><span>{{ captions[forloop.index0] }}</span><h3>{{ labels[forloop.index0] }}</h3><span class="archive-arrow">↗</span></div></a>{% endfor %}</div></section>
+{% schema %}
+{
+  "name": "Edition Archive",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "women_image",
+      "label": "Women campaign"
+    },
+    {
+      "type": "image_picker",
+      "id": "men_image",
+      "label": "Men campaign"
+    },
+    {
+      "type": "image_picker",
+      "id": "unisex_image",
+      "label": "Unisex campaign"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Edition Archive"
+    }
+  ]
+}
+{% endschema %}

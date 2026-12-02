@@ -1,0 +1,18 @@
+<section class="wrap studio-edit" data-edit><div class="edit-header"><div><p class="eyebrow">02 / THE WARDROBE</p><h2 data-reveal>The pieces<br><i>we return to.</i></h2></div><p>Thirty considered pieces. Endless ways to make them yours.</p></div><div class="edit-toolbar"><div class="edit-tabs" role="group" aria-label="Curated product edits">{% assign handles = 'all,women,men,outerwear' | split: ',' %}{% assign labels = 'The edit,Women,Men,Outerwear' | split: ',' %}{% for h in handles %}<button data-edit-tab="{{ h }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ labels[forloop.index0] }}</button>{% endfor %}</div><div class="rail-nav"><button data-rail-prev aria-label="Previous products">←</button><button data-rail-next aria-label="Next products">→</button></div></div>{% for h in handles %}{% assign group = collections[h] %}{% if h == 'all' %}{% assign group = section.settings.collection | default: collections.all %}{% endif %}<div class="edit-rail" data-edit-panel="{{ h }}" {% unless forloop.first %}hidden{% endunless %} tabindex="0" aria-label="{{ h }} products">{% for product in group.products limit: 8 %}{% render 'product-card', item: product %}{% else %}<p class="notice">This edit is being prepared.</p>{% endfor %}</div>{% endfor %}<div class="edit-bottom"><span>STUDIO SELECTION / 03</span><a class="line-link" href="{{ routes.all_products_collection_url }}">View the entire wardrobe ↗</a></div></section>
+{% schema %}
+{
+  "name": "Edition Edit",
+  "settings": [
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Featured edit"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Edition Edit"
+    }
+  ]
+}
+{% endschema %}

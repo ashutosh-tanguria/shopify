@@ -1,0 +1,90 @@
+{%- capture studio_json -%}{"products":[{% for item in collections.all.products limit: 50 %}{"h":{{ item.handle | json }},"t":{{ item.title | json }},"ty":{{ item.type | json }},"p":{{ item.price | json }},"c":{{ item.variants.first.option1 | json }},"img":{{ item.featured_image | image_url: width: 560 | json }},"u":{{ item.url | json }},"v":[{% for v in item.variants %}{"i":{{ v.id }},"s":{{ v.option2 | default: v.option1 | json }},"a":{{ v.available | json }}}{% unless forloop.last %},{% endunless %}{% endfor %}]}{% unless forloop.last %},{% endunless %}{% endfor %}],"looks":[{% for block in section.blocks %}{"name":{{ block.settings.name | json }},"items":{"top":{{ block.settings.top.handle | json }},"bottom":{{ block.settings.bottom.handle | json }},"outer":{{ block.settings.outer.handle | json }},"acc":{{ block.settings.acc.handle | json }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}{%- endcapture -%}
+<section class="wardrobe-lab studio" data-studio id="wardrobe-studio" aria-labelledby="studio-title-{{ section.id }}">
+  <div class="lab-intro"><div><p class="eyebrow">{{ section.settings.eyebrow | escape }}</p><h2 id="studio-title-{{ section.id }}" data-reveal>{{ section.settings.heading_1 | escape }}<br><i>{{ section.settings.heading_2 | escape }}</i></h2></div><div><p>{{ section.settings.text | escape }}</p><span class="lab-note">2D STYLING BOARD / NOT A VIRTUAL FITTING</span></div></div>
+  <div class="studio-looks" data-studio-looks role="group" aria-label="Curated looks"></div>
+  <div class="studio-grid">
+    <div class="studio-board"><header><span>VELMONT / STUDIO BOARD</span><span>YOUR LOOK</span></header><div class="studio-stage" data-studio-stage></div></div>
+    <div class="studio-panel"><div data-studio-panel></div><p class="studio-total" data-studio-total></p>
+      <div class="studio-actions"><button type="button" class="btn" data-studio-add>Add look to bag</button><button type="button" class="btn outline" data-studio-save>Save look</button><button type="button" class="btn outline" data-studio-share>Copy share link</button><button type="button" class="btn outline" data-studio-shuffle>Shuffle</button></div>
+      <p class="studio-msg" role="status" data-studio-msg></p><ul class="studio-saved" data-studio-saved aria-label="Saved looks" hidden></ul>
+      <p class="studio-note">Images are product photographs on a flat board. This is not a virtual try-on. Looks are saved on this device only.</p>
+    </div>
+  </div>
+  <script type="application/json" data-studio-data>{{ studio_json | replace: '</', '<\/' }}</script>
+</section>
+{% schema %}
+{
+  "name": "Wardrobe Studio",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "05 / WARDROBE STUDIO"
+    },
+    {
+      "type": "text",
+      "id": "heading_1",
+      "label": "Heading line 1",
+      "default": "Make it"
+    },
+    {
+      "type": "text",
+      "id": "heading_2",
+      "label": "Heading line 2 (italic)",
+      "default": "yours."
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Intro",
+      "default": "Build a look from the catalogue: top, trousers, outerwear and an accessory. Totals use real prices; sizes show real availability."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "look",
+      "name": "Curated look",
+      "limit": 6,
+      "settings": [
+        {
+          "type": "text",
+          "id": "name",
+          "label": "Look name",
+          "default": "New look"
+        },
+        {
+          "type": "product",
+          "id": "top",
+          "label": "Top"
+        },
+        {
+          "type": "product",
+          "id": "bottom",
+          "label": "Trousers"
+        },
+        {
+          "type": "product",
+          "id": "outer",
+          "label": "Outerwear"
+        },
+        {
+          "type": "product",
+          "id": "acc",
+          "label": "Accessory"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Wardrobe Studio",
+      "blocks": [
+        {
+          "type": "look"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

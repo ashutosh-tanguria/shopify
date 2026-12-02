@@ -1,0 +1,28 @@
+<section class="atelier"><div class="atelier-photo">{% render 'photo', photo:section.settings.image, fallback:'editorial-campaign.jpg', alt:'Seasonal campaign', eager:false, sizes:'100vw' %}<div class="atelier-caption"><span>FIG. 03 — MOVEMENT STUDY</span><span>VELMONT / A.W.</span></div></div><div class="atelier-copy"><p class="eyebrow">04 / THE STYLE NOTES</p><h2 data-reveal>In<br><i>motion.</i></h2><p>A dialogue between structure and ease. Build your own version of the look with these studio selections.</p><div class="atelier-products">{% assign handles = 'oversized-wool-blazer,structured-overcoat' | split: ',' %}{% for h in handles %}{% assign key = 'product_' | append:forloop.index %}{% assign item = section.settings[key] | default: all_products[h] %}{% if item != blank %}<article><a href="{{ item.url }}">{% if item.featured_image %}{{ item.featured_image | image_url: width: 200 | image_tag: loading:'lazy' }}{% else %}{% render 'sample-image', item:item %}{% endif %}</a><div><span>{{ item.type | escape }}</span><a href="{{ item.url }}">{{ item.title | escape }}</a><small>{{ item.price | money }}</small></div><a class="atelier-plus" href="{{ item.url }}" data-quick="{{ item.handle }}" aria-label="Quick shop {{ item.title | escape }}">+</a></article>{% endif %}{% endfor %}</div><a class="line-link" href="{{ pages.lookbook.url | default: routes.all_products_collection_url }}">View the full editorial ↗</a></div></section>
+{% schema %}
+{
+  "name": "Edition Atelier",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Campaign image"
+    },
+    {
+      "type": "product",
+      "id": "product_1",
+      "label": "First look piece"
+    },
+    {
+      "type": "product",
+      "id": "product_2",
+      "label": "Second look piece"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Edition Atelier"
+    }
+  ]
+}
+{% endschema %}

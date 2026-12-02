@@ -1,0 +1,15 @@
+<footer class="footer"><div class="foot-grid"><div><a class="brand" href="{{ routes.root_url }}">{% render 'brand' %}</a><p>{{ section.settings.note | escape }}</p></div><div><h2>Collections</h2>{% render 'collection-links' %}</div><div><h2>Client services</h2>{% assign handles = 'contact,faq,size-guide,order-tracking,shipping,returns' | split: ',' %}{% for handle in handles %}{% assign entry = pages[handle] %}{% if entry != blank %}<a href="{{ entry.url }}">{{ entry.title | escape }}</a>{% endif %}{% endfor %}{% if settings.whatsapp != blank %}<a href="{{ settings.whatsapp }}">WhatsApp support</a>{% endif %}</div><div><h2>The studio</h2><a href="{{ pages.about.url | default: '/pages/about' }}">About us</a><a href="{{ pages.lookbook.url | default: '/pages/lookbook' }}">Lookbook</a><a href="{{ routes.account_url }}">My account</a><a href="{{ shop.privacy_policy.url | default: pages.privacy.url }}">Privacy policy</a><a href="{{ shop.terms_of_service.url | default: pages.terms.url }}">Terms and conditions</a>{% if shop.refund_policy.url != blank %}<a href="{{ shop.refund_policy.url }}">Refund policy</a>{% endif %}{% if shop.shipping_policy.url != blank %}<a href="{{ shop.shipping_policy.url }}">Shipping policy</a>{% endif %}</div></div><div class="footer-word" aria-hidden="true">VELMONT STUDIO</div><div class="colophon"><span>© {{ 'now' | date: '%Y' }} {{ shop.name | escape }}</span>
+{% form 'localization' %}{% if localization.available_countries.size > 1 %}<label>Country <select name="country_code">{% for country in localization.available_countries %}<option value="{{ country.iso_code }}" {% if country.iso_code == localization.country.iso_code %}selected{% endif %}>{{ country.name }} · {{ country.currency.iso_code }}</option>{% endfor %}</select></label>{% endif %}{% if localization.available_languages.size > 1 %}<label>Language <select name="language_code">{% for language in localization.available_languages %}<option value="{{ language.iso_code }}" {% if language.iso_code == localization.language.iso_code %}selected{% endif %}>{{ language.endonym_name }}</option>{% endfor %}</select></label>{% endif %}{% if localization.available_countries.size > 1 or localization.available_languages.size > 1 %}<button>Apply</button>{% else %}<span>{{ localization.country.name }} · {{ cart.currency.iso_code }}</span>{% endif %}{% endform %}</div></footer>
+{% schema %}
+{
+  "name": "Footer",
+  "settings": [
+    {
+      "type": "text",
+      "id": "note",
+      "label": "Brand line",
+      "default": "Considered clothing for everyday life."
+    }
+  ]
+}
+{% endschema %}

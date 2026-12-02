@@ -1,0 +1,25 @@
+<section class="studio-intro wrap" id="studio-intro"><div class="studio-meta"><span>01 / THE PHILOSOPHY</span><span>VELMONT STUDIO / CONCEPT</span></div><div class="studio-statement"><div class="studio-small"><span class="tiny-star">✳</span><p>Clothing for the space<br>between occasions.</p></div><h2 data-reveal>{{ section.settings.title | escape }}<br><i>{{ section.settings.subtitle | escape }}</i></h2><div class="studio-side"><p>Defined by proportion, texture and restraint. Pieces to wear, repeat and make your own.</p><a class="line-link" href="{{ pages.about.url | default: routes.root_url }}">Our point of view ↗</a></div></div><div class="studio-foot"><span>DESIGNED AS A WARDROBE, NOT A SEASON.</span><span>01 — 03 / THE EDIT</span></div></section>
+{% schema %}
+{
+  "name": "Edition Intro",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "More feeling."
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Second line",
+      "default": "Less noise."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Edition Intro"
+    }
+  ]
+}
+{% endschema %}

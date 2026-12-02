@@ -1,0 +1,66 @@
+<section class="hero"><div class="hero-photo">{% if section.settings.mobile_image != blank %}<picture><source media="(max-width: 600px)" srcset="{{ section.settings.mobile_image | image_url: width: 900 }}">{% endif %}{% render 'photo', photo: section.settings.image, fallback: 'editorial-hero.jpg', alt: section.settings.alt, width: 1800, height: 980, eager: true, sizes:'100vw' %}{% if section.settings.mobile_image != blank %}</picture>{% endif %}</div><div class="hero-copy"><p class="eyebrow"><span class="rule"></span>{{ section.settings.kicker | escape }}</p><h1>{{ section.settings.title | escape }}<br><em>{{ section.settings.italic | escape }}</em></h1><p class="hero-desc">{{ section.settings.description | escape }}</p><a class="btn ivory" href="{{ section.settings.link | default: collections['new-arrivals'].url | default: routes.all_products_collection_url }}">{{ section.settings.cta | escape }}</a></div><span class="hero-index">EDITION 02 &nbsp; — &nbsp; THE WINTER EDIT</span><span class="hero-caption">{{ section.settings.caption | escape }}</span></section>
+{% schema %}
+{
+  "name": "Editorial hero",
+  "settings": [
+    {"type":"image_picker","id":"mobile_image","label":"Mobile campaign photograph"},
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Campaign photograph"
+    },
+    {
+      "type": "text",
+      "id": "alt",
+      "label": "Image description",
+      "default": "Autumn campaign in warm architectural light"
+    },
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "Eyebrow",
+      "default": "AUTUMN / WINTER COLLECTION"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Headline",
+      "default": "Quiet"
+    },
+    {
+      "type": "text",
+      "id": "italic",
+      "label": "Italic headline",
+      "default": "Structure."
+    },
+    {
+      "type": "text",
+      "id": "description",
+      "label": "Description",
+      "default": "Considered layers. Sculptural silhouettes. A wardrobe for the changing light."
+    },
+    {
+      "type": "text",
+      "id": "cta",
+      "label": "Button",
+      "default": "Shop the collection"
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Button link"
+    },
+    {
+      "type": "text",
+      "id": "caption",
+      "label": "Photo caption",
+      "default": "VELMONT STUDIO  /  AUTUMN EDIT"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Editorial hero"
+    }
+  ]
+}
+{% endschema %}

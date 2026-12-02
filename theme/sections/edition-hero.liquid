@@ -1,0 +1,51 @@
+<section class="edition-hero" data-edition aria-label="Seasonal campaign"><div class="edition-media"><figure class="edition-frame is-active" data-frame="0">{% render 'photo', photo:section.settings.image, fallback:'editorial-edition03.jpg', alt:'Seasonal campaign', eager:true, sizes:'100vw' %}</figure><figure class="edition-frame" data-frame="1" hidden>{% render 'photo', photo:section.settings.image_2, fallback:'editorial-hero.jpg', alt:'Seasonal campaign', eager:false, sizes:'100vw' %}</figure><figure class="edition-frame" data-frame="2" hidden>{% render 'photo', photo:section.settings.image_3, fallback:'editorial-campaign.jpg', alt:'Seasonal campaign', eager:false, sizes:'100vw' %}</figure></div><div class="edition-scrim"></div><div class="edition-top"><span>VELMONT / STUDIO</span><span>COLLECTION NO. 03<br> AUTUMN — WINTER</span></div><div class="edition-content"><p class="edition-kicker"><span></span> <span data-chapter-label>01 — A STUDY IN FORM</span></p><h1 data-hero-title><span>{{ section.settings.title | escape }}</span><span><i>{{ section.settings.subtitle | escape }}</i></span></h1><p data-hero-desc>{{ section.settings.description | escape }}</p><a class="edition-cta" data-hero-link href="{{ section.settings.link | default: collections['new-arrivals'].url | default: routes.all_products_collection_url }}">Explore the collection <span>↗</span></a></div><div class="edition-controls"><a class="edition-scroll" href="#studio-intro">↓ <span>SCROLL TO EXPLORE</span></a><div class="edition-chapters" role="group" aria-label="Campaign chapters"><button data-chapter="0" aria-pressed="true"><span>01</span><i></i><b>FORM</b></button><button data-chapter="1" aria-pressed="false"><span>02</span><i></i><b>TEXTURE</b></button><button data-chapter="2" aria-pressed="false"><span>03</span><i></i><b>MOTION</b></button></div><span class="edition-credit">IMAGE 01 / 03</span></div></section>
+{% schema %}
+{
+  "name": "Edition Hero",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Chapter 1"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_2",
+      "label": "Chapter 2"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_3",
+      "label": "Chapter 3"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Headline",
+      "default": "The art"
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Italic headline",
+      "default": "of less."
+    },
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": "Description",
+      "default": "Clothing with presence. Nothing in excess. A new vocabulary for the everyday."
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Collection link"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Edition Hero"
+    }
+  ]
+}
+{% endschema %}

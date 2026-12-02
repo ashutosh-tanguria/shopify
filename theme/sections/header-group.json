@@ -1,0 +1,16 @@
+{
+  "name": "Header",
+  "type": "header",
+  "sections": {
+    "announcement": {
+      "type": "announcement"
+    },
+    "header": {
+      "type": "header"
+    }
+  },
+  "order": [
+    "announcement",
+    "header"
+  ]
+}
