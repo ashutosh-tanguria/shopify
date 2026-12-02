@@ -1,0 +1,26 @@
+{
+  "passed": [
+    "homepage renders",
+    "collection catalogue and pagination",
+    "shareable filter and sorting",
+    "predictive search and search results",
+    "variant selection, unavailable variant and image zoom",
+    "wishlist save, persistence, remove",
+    "cart add, update, persistence, checkout, remove",
+    "quick-add and escape dialog",
+    "contact and newsletter demo states",
+    "8 responsive widths x 4 routes, mobile menu/filter/cart",
+    "no browser JS exceptions"
+  ],
+  "browser": "Chromium",
+  "viewport_widths": [
+    320,
+    375,
+    390,
+    768,
+    1024,
+    1280,
+    1440,
+    1920
+  ]
+}

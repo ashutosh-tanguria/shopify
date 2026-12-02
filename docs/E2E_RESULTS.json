@@ -1,0 +1,25 @@
+{
+  "browser": "Chromium (Playwright)",
+  "passed": [
+    "Studio: looks, real totals, remove optional slot",
+    "Studio: unavailable sizes disabled",
+    "Studio: add whole look to bag (4 lines, count 4)",
+    "Studio: reproducible share URL + hostile URL params ignored",
+    "Studio: save look persists after reload, delete works",
+    "Collection tiles: per-product backdrop colours and numbers",
+    "Hero: picker swaps piece, backdrop colour and CTA",
+    "Moods: occasion tabs filter the rail",
+    "PDP: sticky buy bar appears on scroll and adds to bag",
+    "Material Explorer: ARIA tabs with keyboard",
+    "Pinned story: chapters, rail jump, final CTA, no overflow",
+    "Pinned story: static layout under reduced motion",
+    "Browser back/forward",
+    "Invalid cart requests rejected without 5xx",
+    "Concurrent customer sessions are isolated",
+    "Reduced motion: studio animation disabled",
+    "No broken internal links or missing images",
+    "Keyboard: skip link, search dialog open/Escape",
+    "No JS exceptions / failed requests / console errors"
+  ],
+  "failed": []
+}

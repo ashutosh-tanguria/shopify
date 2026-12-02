@@ -1,0 +1,173 @@
+{
+  "method": "Chromium offline DOM using actual HTTP HTML; no live navigation",
+  "layouts": [
+    {
+      "width": 320,
+      "route": "/",
+      "overflow_px": 0
+    },
+    {
+      "width": 320,
+      "route": "/collections/all",
+      "overflow_px": 0
+    },
+    {
+      "width": 320,
+      "route": "/products/oversized-wool-blazer",
+      "overflow_px": 0
+    },
+    {
+      "width": 320,
+      "route": "/cart",
+      "overflow_px": 0
+    },
+    {
+      "width": 375,
+      "route": "/",
+      "overflow_px": 0
+    },
+    {
+      "width": 375,
+      "route": "/collections/all",
+      "overflow_px": 0
+    },
+    {
+      "width": 375,
+      "route": "/products/oversized-wool-blazer",
+      "overflow_px": 0
+    },
+    {
+      "width": 375,
+      "route": "/cart",
+      "overflow_px": 0
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "overflow_px": 0
+    },
+    {
+      "width": 390,
+      "route": "/collections/all",
+      "overflow_px": 0
+    },
+    {
+      "width": 390,
+      "route": "/products/oversized-wool-blazer",
+      "overflow_px": 0
+    },
+    {
+      "width": 390,
+      "route": "/cart",
+      "overflow_px": 0
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "overflow_px": 0
+    },
+    {
+      "width": 768,
+      "route": "/collections/all",
+      "overflow_px": 0
+    },
+    {
+      "width": 768,
+      "route": "/products/oversized-wool-blazer",
+      "overflow_px": 0
+    },
+    {
+      "width": 768,
+      "route": "/cart",
+      "overflow_px": 0
+    },
+    {
+      "width": 1024,
+      "route": "/",
+      "overflow_px": 0
+    },
+    {
+      "width": 1024,
+      "route": "/collections/all",
+      "overflow_px": 0
+    },
+    {
+      "width": 1024,
+      "route": "/products/oversized-wool-blazer",
+      "overflow_px": 0
+    },
+    {
+      "width": 1024,
+      "route": "/cart",
+      "overflow_px": 0
+    },
+    {
+      "width": 1280,
+      "route": "/",
+      "overflow_px": 0
+    },
+    {
+      "width": 1280,
+      "route": "/collections/all",
+      "overflow_px": 0
+    },
+    {
+      "width": 1280,
+      "route": "/products/oversized-wool-blazer",
+      "overflow_px": 0
+    },
+    {
+      "width": 1280,
+      "route": "/cart",
+      "overflow_px": 0
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "overflow_px": 0
+    },
+    {
+      "width": 1440,
+      "route": "/collections/all",
+      "overflow_px": 0
+    },
+    {
+      "width": 1440,
+      "route": "/products/oversized-wool-blazer",
+      "overflow_px": 0
+    },
+    {
+      "width": 1440,
+      "route": "/cart",
+      "overflow_px": 0
+    },
+    {
+      "width": 1920,
+      "route": "/",
+      "overflow_px": 0
+    },
+    {
+      "width": 1920,
+      "route": "/collections/all",
+      "overflow_px": 0
+    },
+    {
+      "width": 1920,
+      "route": "/products/oversized-wool-blazer",
+      "overflow_px": 0
+    },
+    {
+      "width": 1920,
+      "route": "/cart",
+      "overflow_px": 0
+    }
+  ],
+  "interactive_checks": [
+    "Campaign selector and keyboard navigation",
+    "Collection edit tab selection",
+    "Rail next/previous scrolling",
+    "Mobile rail",
+    "Wardrobe lab selection and shuffle"
+  ],
+  "javascript_errors": []
+}

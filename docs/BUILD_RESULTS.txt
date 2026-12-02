@@ -1,0 +1,5 @@
+
+> velmont-studio@3.0.0 build
+> node scripts/verify.js
+
+Verified 45 JSON/schema files, template/section/snippet references, 30 products, 60 media assets, and JavaScript syntax. This is structural verification, not Shopify Theme Check.
