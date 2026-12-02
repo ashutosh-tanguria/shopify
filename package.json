@@ -1,0 +1,18 @@
+{
+  "name": "velmont-studio",
+  "version": "4.0.0",
+  "private": true,
+  "description": "Premium Shopify theme and independent portfolio demo",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "node preview/server.js",
+    "start": "node preview/server.js",
+    "test": "node --test tests/*.test.js",
+    "build": "node scripts/verify.js",
+    "package": "node scripts/package.js",
+    "enable:gsap": "node scripts/enable-gsap.js",
+    "test:browser": "python3 tests/e2e-v4.py"
+  }
+}

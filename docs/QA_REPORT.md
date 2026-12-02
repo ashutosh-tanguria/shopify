@@ -1,0 +1,17 @@
+# QA and acceptance report — 3.0
+
+## Executed in this environment
+- `npm install --offline`: passed (zero mandatory third-party runtime packages).
+- `npm test`: 15/15 Node automated test groups passed. Tests cover exact category distribution and unique SKUs, all storefront routes, product JSON endpoints, internal links/media, filtering/sort/pagination/search, escaped input, add/update/remove, invalid quantities and unavailable inventory, atomic multi-add, session isolation, concurrent inventory validation, demo checkout/accounts, contact/newsletter and security headers/404.
+- `npm run build`: structural checks passed for 45 JSON/section schema files, cross-references, 30 canonical products, 60 media files and JS syntax. This does not execute Shopify Liquid or substitute for Shopify Theme Check.
+- Static Chromium screenshots: 32 page/viewport combinations (4 routes × 8 widths: 320, 375, 390, 768, 1024, 1280, 1440, 1920) with zero horizontal overflow. Actual HTTP HTML was inlined with its local CSS/images and rendered using Chromium `set_content`. Live browser navigation and browser network interactions remain blocked. Edition 03 additionally executed actual DOM interactions in Chromium offline: campaign chapter switch, arrow-key navigation, rail tabs and previous/next controls, mobile rail and Wardrobe Lab selection/shuffle with product link updates. No JS errors in these offline interaction checks. See `EDITION_BROWSER_RESULTS.json` and `screenshots/`.
+
+## Blocked / not verified
+- Live Playwright browser navigation to localhost and 127.0.0.1 was explicitly blocked by the managed Chromium policy (`ERR_BLOCKED_BY_ADMINISTRATOR`). No attempt was made to change that policy. `tests/browser.py` is included for execution in a normal local browser environment. Wishlist persistence, full shopping keyboard navigation, cart drawer UI, predictive search UI, client animation timing and full browser journeys require that run.
+- npm registry was unreachable (EAI_AGAIN), so GSAP and LiquidJS could not be downloaded. Shared storefront motion uses Web Animations and CSS with reduced-motion support; optional GSAP hooks are provided, but GSAP is **not bundled or tested**. The preview uses a dependency-free server-side renderer with shared CSS/JS, assets and catalogue instead of executing native Liquid. Its markup mirrors the theme but can diverge.
+- Shopify Theme Check/CLI and a connected development store were unavailable. Native Liquid rendering, JSON-template acceptance, editor blocks, real checkout, localization and app integration behavior remain unverified. The theme ZIP has the correct root layout, not a guarantee Shopify will accept it without changes.
+- Lighthouse and formal WCAG 2.2 AA audit not run. Do not infer score or conformance from the static layout tests.
+- Native accounts, payments, tax, shipping, analytics, emails, advertising, carrier tracking and all external services require merchant setup and real testing.
+
+## Launch gate
+Before any public commercial launch, run the browser suite locally, run Shopify Theme Check and install to an unpublished development store, import catalogue and actual media, configure apps and policies, and test checkout in Shopify test mode. Validate all supported browsers and the merchant's target markets. Demo inventory is per-session sample availability, not a real shared stock reservation system. Demo carts are held in server memory and expire after 24 hours or a server restart.
