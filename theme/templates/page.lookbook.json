@@ -1,0 +1,41 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-lookbook",
+      "blocks": {
+        "women": {
+          "type": "look",
+          "settings": {
+            "fallback": "women",
+            "fallback_handle": "oversized-wool-blazer",
+            "caption": "Soft structure"
+          }
+        },
+        "men": {
+          "type": "look",
+          "settings": {
+            "fallback": "men",
+            "fallback_handle": "textured-work-jacket",
+            "caption": "Everyday layers"
+          }
+        },
+        "unisex": {
+          "type": "look",
+          "settings": {
+            "fallback": "unisex",
+            "fallback_handle": "boxy-cotton-overshirt",
+            "caption": "The in-between"
+          }
+        }
+      },
+      "block_order": [
+        "women",
+        "men",
+        "unisex"
+      ]
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

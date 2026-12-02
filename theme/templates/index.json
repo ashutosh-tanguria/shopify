@@ -1,0 +1,339 @@
+{
+  "sections": {
+    "hero": {
+      "type": "vm-hero",
+      "blocks": {
+        "p1": {
+          "type": "piece",
+          "settings": {
+            "product": "structured-overcoat",
+            "backdrop": "#26322d",
+            "ghost": "OUTER"
+          }
+        },
+        "p2": {
+          "type": "piece",
+          "settings": {
+            "product": "sand-knit-crew",
+            "backdrop": "#5b2a2c",
+            "ghost": "KNIT"
+          }
+        },
+        "p3": {
+          "type": "piece",
+          "settings": {
+            "product": "oversized-wool-blazer",
+            "backdrop": "#8a5a3c",
+            "ghost": "TAILORING"
+          }
+        },
+        "p4": {
+          "type": "piece",
+          "settings": {
+            "product": "fluid-satin-shirt",
+            "backdrop": "#4f6258",
+            "ghost": "EVENING"
+          }
+        },
+        "p5": {
+          "type": "piece",
+          "settings": {
+            "product": "boxy-cotton-overshirt",
+            "backdrop": "#2f3b4a",
+            "ghost": "SHIRTING"
+          }
+        }
+      },
+      "block_order": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ]
+    },
+    "atelier": {
+      "type": "edition-atelier"
+    },
+    "material": {
+      "type": "edition-material"
+    },
+    "new": {
+      "type": "featured",
+      "settings": {
+        "heading": "New arrivals.",
+        "kicker": "04 / JUST LANDED",
+        "fallback_collection": "new-arrivals",
+        "limit": 4
+      }
+    },
+    "recent": {
+      "type": "recently-viewed"
+    },
+    "letters": {
+      "type": "newsletter"
+    },
+    "lab": {
+      "type": "edition-lab",
+      "blocks": {
+        "look_1": {
+          "type": "look",
+          "settings": {
+            "name": "Sand & charcoal",
+            "top": "sand-knit-crew",
+            "bottom": "pleated-wool-trouser",
+            "outer": "structured-overcoat",
+            "acc": "studio-leather-belt"
+          }
+        },
+        "look_2": {
+          "type": "look",
+          "settings": {
+            "name": "Weekend ease",
+            "top": "heavy-cotton-tee",
+            "bottom": "straight-black-denim",
+            "outer": "textured-work-jacket",
+            "acc": "canvas-carryall"
+          }
+        },
+        "look_3": {
+          "type": "look",
+          "settings": {
+            "name": "Evening line",
+            "top": "fluid-satin-shirt",
+            "bottom": "linen-tailored-trouser",
+            "outer": "oversized-wool-blazer",
+            "acc": "studio-leather-belt"
+          }
+        },
+        "look_4": {
+          "type": "look",
+          "settings": {
+            "name": "Tonal olive",
+            "top": "washed-linen-shirt",
+            "bottom": "wide-utility-trouser",
+            "outer": "long-wrap-coat",
+            "acc": "canvas-carryall"
+          }
+        }
+      },
+      "block_order": [
+        "look_1",
+        "look_2",
+        "look_3",
+        "look_4"
+      ]
+    },
+    "marquee": {
+      "type": "vm-marquee",
+      "settings": {
+        "collection": "all"
+      }
+    },
+    "statement": {
+      "type": "vm-statement",
+      "blocks": {
+        "s0": {
+          "type": "stat",
+          "settings": {
+            "value": "30",
+            "label": "Numbered pieces"
+          }
+        },
+        "s1": {
+          "type": "stat",
+          "settings": {
+            "value": "7",
+            "label": "Wardrobes"
+          }
+        },
+        "s2": {
+          "type": "stat",
+          "settings": {
+            "value": "XS\u2013XL",
+            "label": "Sizes with live stock"
+          }
+        }
+      },
+      "block_order": [
+        "s0",
+        "s1",
+        "s2"
+      ]
+    },
+    "moods": {
+      "type": "vm-moods",
+      "settings": {
+        "collection": "all"
+      },
+      "blocks": {
+        "work": {
+          "type": "mood",
+          "settings": {
+            "key": "work",
+            "label": "Work"
+          }
+        },
+        "weekend": {
+          "type": "mood",
+          "settings": {
+            "key": "weekend",
+            "label": "Weekend"
+          }
+        },
+        "layer": {
+          "type": "mood",
+          "settings": {
+            "key": "layer",
+            "label": "Layering"
+          }
+        },
+        "evening": {
+          "type": "mood",
+          "settings": {
+            "key": "evening",
+            "label": "Evening"
+          }
+        },
+        "travel": {
+          "type": "mood",
+          "settings": {
+            "key": "travel",
+            "label": "Travel"
+          }
+        }
+      },
+      "block_order": [
+        "work",
+        "weekend",
+        "layer",
+        "evening",
+        "travel"
+      ]
+    },
+    "shelves": {
+      "type": "vm-shelves",
+      "blocks": {
+        "c0": {
+          "type": "shelf",
+          "settings": {
+            "collection": "basics"
+          }
+        },
+        "c1": {
+          "type": "shelf",
+          "settings": {
+            "collection": "shirts"
+          }
+        },
+        "c2": {
+          "type": "shelf",
+          "settings": {
+            "collection": "knitwear"
+          }
+        },
+        "c3": {
+          "type": "shelf",
+          "settings": {
+            "collection": "trousers"
+          }
+        },
+        "c4": {
+          "type": "shelf",
+          "settings": {
+            "collection": "outerwear"
+          }
+        },
+        "c5": {
+          "type": "shelf",
+          "settings": {
+            "collection": "dresses-tops"
+          }
+        },
+        "c6": {
+          "type": "shelf",
+          "settings": {
+            "collection": "accessories"
+          }
+        }
+      },
+      "block_order": [
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    "story": {
+      "type": "vm-story",
+      "settings": {
+        "final_link": "/?look=sand-knit-crew,pleated-wool-trouser,structured-overcoat,studio-leather-belt&sizes=M,M,M,M"
+      },
+      "blocks": {
+        "c0": {
+          "type": "chapter",
+          "settings": {
+            "product": "sand-knit-crew",
+            "label": "Top",
+            "backdrop": "#5b2a2c",
+            "ghost": "KNIT",
+            "text": "80% wool, 20% nylon. Relaxed fit."
+          }
+        },
+        "c1": {
+          "type": "chapter",
+          "settings": {
+            "product": "pleated-wool-trouser",
+            "label": "Trousers",
+            "backdrop": "#8a5a3c",
+            "ghost": "TAILORING",
+            "text": "70% wool, 30% polyester. Relaxed tapered leg."
+          }
+        },
+        "c2": {
+          "type": "chapter",
+          "settings": {
+            "product": "structured-overcoat",
+            "label": "Outerwear",
+            "backdrop": "#2f3b4a",
+            "ghost": "OUTER",
+            "text": "80% wool, 20% nylon. Long relaxed fit."
+          }
+        },
+        "c3": {
+          "type": "chapter",
+          "settings": {
+            "product": "studio-leather-belt",
+            "label": "Detail",
+            "backdrop": "#26322d",
+            "ghost": "DETAIL",
+            "text": "100% leather. Adjustable fit."
+          }
+        }
+      },
+      "block_order": [
+        "c0",
+        "c1",
+        "c2",
+        "c3"
+      ]
+    }
+  },
+  "order": [
+    "hero",
+    "marquee",
+    "statement",
+    "story",
+    "moods",
+    "shelves",
+    "atelier",
+    "lab",
+    "material",
+    "new",
+    "recent",
+    "letters"
+  ]
+}
