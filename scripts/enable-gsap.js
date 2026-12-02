@@ -1,0 +1,1 @@
+const fs=require('node:fs'),path=require('node:path');try{const source=require.resolve('gsap/dist/gsap.min.js');fs.copyFileSync(source,path.resolve(__dirname,'../theme/assets/gsap.min.js'));console.log('GSAP copied. Enable Motion > optional GSAP in Shopify Theme Editor.')}catch{console.error('Install first: npm install --no-save gsap');process.exitCode=1}

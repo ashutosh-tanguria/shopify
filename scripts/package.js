@@ -1,0 +1,1 @@
+const cp=require('node:child_process'),path=require('node:path');const root=path.resolve(__dirname,'..');cp.execFileSync(process.platform==='win32'?'python':'python3',[path.join(__dirname,'package.py')],{cwd:root,stdio:'inherit'});
